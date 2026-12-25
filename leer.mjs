@@ -5,6 +5,7 @@ export function numero(texto) {
   if (typeof texto === 'number') return texto;
   let s = String(texto ?? '').replace(/&nbsp;|&#160;|&euro;|&pound;/g, ' ').replace(/[^\d.,]/g, '').replace(/^[.,]+|[.,]+$/g, '');
   if (!s) return null;
+  if (/^\d+\.\d{4,}$/.test(s)) return Math.round(Number(s) * 100) / 100; // 84.996001
   const decimal = s.match(/[.,](\d{1,2})$/);
   if (decimal) s = s.slice(0, -decimal[0].length).replace(/[.,]/g, '') + '.' + decimal[1];
   else s = s.replace(/[.,]/g, '');
