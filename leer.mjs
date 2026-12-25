@@ -102,15 +102,20 @@ function deTiendaPropia(html, zona) {
     const rebajado = numero(m[1]), normal = numero(m[2]);
     return { ahora: rebajado ?? normal, antes: rebajado ? normal : null, moneda: 'EUR' };
   }
+  // Hoffenheim: el resumen del producto
+  if ((m = zona.match(/<tsgh-product-summary\b[\s\S]{0,1500}/))) return deLoVisible(m[0]);
+  // Monza
+  if ((m = html.match(/"variant_videos":\{[^{}]*\},"regular":\{"price":"([\d.]+)"[^}]*\}(?:,"final":\{"price":"([\d.]+)")?/)))
+    return { ahora: numero(Number(m[2] ?? m[1])), antes: m[2] ? numero(Number(m[1])) : null, moneda: 'EUR' };
   // Heerenveen
   if ((m = html.match(/item_name:\s*"[^"]*",\s*currency:\s*"(\w+)",\s*price:\s*([\d.]+)/)))
     return { ahora: numero(Math.round(m[2] * 100) / 100), moneda: m[1] };
   return {};
 }
 
-// Último recurso: el primer precio que se ve debajo del título.
+// Último recurso: el primer precio que se ve debajo del título. Por debajo de 25 no es una camiseta, sino un extra.
 function deLoVisible(zona) {
-  const [a, b] = importesDe(zona).filter(x => x.v >= 10);
+  const [a, b] = importesDe(zona).filter(x => x.v >= 25);
   if (!a) return {};
   const simbolo = zona.slice(a.i, a.i + 60).match(/€|£|EUR|GBP/)?.[0];
   const moneda = { '€': 'EUR', '£': 'GBP' }[simbolo] ?? simbolo ?? null;
@@ -118,10 +123,10 @@ function deLoVisible(zona) {
 }
 
 // La zona de la ficha: desde el título del producto, sin llegar a los productos relacionados.
-function ficha(html) {
+function ficha(html, largo = 15000) {
   const limpio = html.replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, '').replace(/&#32;|&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
   const i = limpio.search(/<h1\b/i);
-  return i < 0 ? '' : limpio.slice(i, i + 15000);
+  return i < 0 ? '' : limpio.slice(i, i + largo);
 }
 
 const IMPORTE = /(?:€|£|\$|&euro;|&pound;)\s*(?:<[^>]*>\s*)*(\d[\d.,]*)|(\d[\d.,]*)\s*(?:&nbsp;|\s|<[^>]*>)*(?:€|£|\$|&euro;|&pound;|EUR\b|GBP\b)/g;
@@ -155,7 +160,7 @@ export function pagina(html) {
   const campos = deCampos(html);
   if (campos.ahora) return oferta(campos.ahora, campos.antes, deMetas(html).moneda ?? deJsonLd(html).moneda ?? null);
   const ld = deJsonLd(html), meta = deMetas(html), tallas = deTallas(html);
-  const zona = ficha(html), propia = deTiendaPropia(html, zona);
+  const zona = ficha(html), propia = deTiendaPropia(html, ficha(html, 60000));
   if (propia.antes) return oferta(propia.ahora, propia.antes, propia.moneda);
   const ahora = ld.ahora ?? meta.ahora ?? tallas.ahora ?? propia.ahora, moneda = ld.moneda ?? meta.moneda ?? propia.moneda ?? null;
   if (!ahora) { const v = deLoVisible(zona); return oferta(v.ahora, v.antes, v.moneda); }

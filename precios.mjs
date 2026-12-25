@@ -51,7 +51,8 @@ async function mira(url, permitido) {
   return pagina(await (await pide(url)).text());
 }
 
-const tiendas = Object.entries(Object.groupBy(enlaces, u => new URL(u).origin));
+const porTienda = lista => Object.entries(Object.groupBy(lista, u => new URL(u).origin));
+let tiendas = porTienda(enlaces);
 async function trabajador() {
   for (let t; (t = tiendas.shift());) {
     const permitido = await reglas(t[0]);
@@ -70,6 +71,9 @@ async function trabajador() {
   }
 }
 await Promise.all(Array.from({ length: A_LA_VEZ }, trabajador));
+// Segunda oportunidad para los fallos de conexión, que suelen ser pasajeros. Los bloqueos (403) no se repiten.
+tiendas = porTienda(enlaces.filter(u => /TIMEOUT|TIMEDOUT|SOCKET|ECONN|aborted|HTTP 5/i.test(informe[u].motivo ?? '')));
+if (tiendas.length) { await espera(PAUSA * 10); await Promise.all(Array.from({ length: A_LA_VEZ }, trabajador)); }
 
 const orden = o => Object.fromEntries(enlaces.filter(u => o[u]).map(u => [u, o[u]]));
 await writeFile('ofertas.json', JSON.stringify({ actualizado: hoy.toISOString(), ofertas: orden(ofertas) }, null, 1) + '\n');
