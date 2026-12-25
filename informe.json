@@ -42,17 +42,20 @@
  "https://store.fcbarcelona.com/products/fc-barcelona-home-fullshirt-26-27-ucl": {
   "ok": true,
   "ahora": 124.99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://store.fcbarcelona.com/products/fc-barcelona-away-fullshirt-26-27-ucl-away-2627": {
   "ok": true,
   "ahora": 124.99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://store.fcbarcelona.com/products/fc-barcelona-mens-third-fullshirt-26-27-ucl-third-2627": {
   "ok": true,
   "ahora": 124.99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.realbetisbalompie.es/products/camiseta-primera-equipacion-real-betis-26-27-adulto-manga-corta-002225": {
   "ok": true,
@@ -1314,17 +1317,20 @@
  "https://store.frosinonecalcio.com/products/maglia-gara-home-26-27-gialla": {
   "ok": true,
   "ahora": 93,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://store.frosinonecalcio.com/products/maglia-gara-away-26-27-beige": {
   "ok": true,
   "ahora": 93,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://store.frosinonecalcio.com/products/maglia-gara-third-26-27-nera": {
   "ok": true,
   "ahora": 93,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://genoacfc.it/prodotto/maglia-kombat-home-2026-27/": {
   "ok": true,
@@ -1705,17 +1711,20 @@
  "https://shop.sampdoria.it/products/maglia-gara-home-2026-27": {
   "ok": true,
   "ahora": 99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.sampdoria.it/products/maglia-gara-away-2026-27": {
   "ok": true,
   "ahora": 99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.sampdoria.it/products/maglia-gara-third-2026-27": {
   "ok": true,
   "ahora": 99,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.fc-suedtirol.com/products/match-home-jersey-26-27-copia": {
   "ok": true,
@@ -1812,7 +1821,8 @@
  "https://boutique.rcstrasbourgalsace.fr/products/maillot-away-replica-26-27": {
   "ok": true,
   "ahora": 100,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://boutique.rcstrasbourgalsace.fr/products/maillot-third-replica-26-27": {
   "ok": true,
@@ -1864,17 +1874,20 @@
  "https://www.boutique-losc.fr/products/maillot-domicile-26-27": {
   "ok": true,
   "ahora": 104,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://www.boutique-losc.fr/products/maillot-exterieur-26-27": {
   "ok": true,
   "ahora": 104,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://www.boutique-losc.fr/products/maillot-third-26-27": {
   "ok": true,
   "ahora": 104,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://boutique.fclorient.bzh/fr/tenues-de-match/1003-7496-maillot-home-26-27-3563450026732.html": {
   "ok": true,
@@ -2050,8 +2063,9 @@
   "moneda": null
  },
  "https://shop.borussia.de/de-de/p/replica-trikot-home-202627-5786": {
-  "ok": false,
-  "motivo": "The operation was aborted due to timeout"
+  "ok": true,
+  "ahora": 94.95,
+  "moneda": "EUR"
  },
  "https://shop.borussia.de/de-de/p/replica-trikot-away-202627-5788": {
   "ok": true,
@@ -2217,17 +2231,20 @@
  "https://fanartikel.union-zeughaus.de/products/adidas-union-heimtrikot-26-27": {
   "ok": true,
   "ahora": 99.95,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://fanartikel.union-zeughaus.de/products/auswartstrikot-26-27": {
   "ok": true,
   "ahora": 99.95,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://fanartikel.union-zeughaus.de/products/ausweichtrikot-26-27": {
   "ok": true,
   "ahora": 99.95,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.werder.de/trikots/trikot-home-2026-27.html/": {
   "ok": false,
@@ -2520,7 +2537,8 @@
  "https://webshop.fortunasittard.nl/products/fortuna-sittard-uitshirt-2026-2027": {
   "ok": true,
   "ahora": 74.95,
-  "moneda": null
+  "moneda": null,
+  "agotada": true
  },
  "https://shop.ga-eagles.nl/product/thuisshirt-2026-2027-senior/": {
   "ok": true,
