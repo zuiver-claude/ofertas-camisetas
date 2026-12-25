@@ -21,8 +21,8 @@ export function oferta(ahora, antes, moneda) {
 // Tiendas Shopify: /products/loquesea.js da los precios en céntimos.
 export function shopify(producto, moneda) {
   const tallas = producto.variants?.filter(v => v.price) ?? [];
-  const talla = tallas.find(v => v.available) ?? tallas[0];
-  if (!talla) return null;
+  const talla = tallas.find(v => v.available);
+  if (!talla) return tallas.length ? { ahora: tallas[0].price / 100, moneda, agotada: true } : null; // sin tallas no se anuncia la oferta
   return oferta(talla.price / 100, talla.compare_at_price ? talla.compare_at_price / 100 : null, moneda);
 }
 
