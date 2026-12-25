@@ -21,8 +21,8 @@ export function oferta(ahora, antes, moneda) {
 // Tiendas Shopify: /products/loquesea.js da los precios en céntimos.
 export function shopify(producto, moneda) {
   const tallas = producto.variants?.filter(v => v.price) ?? [];
-  const talla = tallas.find(v => v.available) ?? tallas[0];
-  if (!talla) return null;
+  const talla = tallas.find(v => v.available);
+  if (!talla) return tallas.length ? { ahora: tallas[0].price / 100, moneda, agotada: true } : null; // sin tallas no se anuncia la oferta
   return oferta(talla.price / 100, talla.compare_at_price ? talla.compare_at_price / 100 : null, moneda);
 }
 
@@ -76,6 +76,12 @@ function deTallas(html) {
   } catch { return {}; }
 }
 
+// Tienda común a muchos clubes ingleses: el precio y el anterior van en dos campos ocultos.
+function deCampos(html) {
+  const campo = id => numero(html.match(new RegExp(`id=["']${id}["'][^>]*\\bvalue=["']([\\d.,]+)["']`))?.[1]);
+  return { ahora: campo('nowprice_value'), antes: campo('wasprice_value') };
+}
+
 // La zona de la ficha: desde el título del producto, sin llegar a los productos relacionados.
 function ficha(html) {
   const limpio = html.replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>/gi, '').replace(/\s+/g, ' ');
@@ -109,6 +115,8 @@ function deMagento(zona, ahora) {
 }
 
 export function pagina(html) {
+  const campos = deCampos(html);
+  if (campos.ahora) return oferta(campos.ahora, campos.antes, deMetas(html).moneda ?? deJsonLd(html).moneda ?? null);
   const ld = deJsonLd(html), meta = deMetas(html), tallas = deTallas(html);
   const ahora = ld.ahora ?? meta.ahora ?? tallas.ahora, moneda = ld.moneda ?? meta.moneda ?? null;
   if (!ahora) return null;
