@@ -1419,16 +1419,19 @@
   "moneda": null
  },
  "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-home-20262027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 84.9,
+  "moneda": "EUR"
  },
  "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-away-20262027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 84.9,
+  "moneda": "EUR"
  },
  "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-third-20262027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 84.9,
+  "moneda": "EUR"
  },
  "https://store.sscnapoli.it/products/ssc-napoli-maglia-gara-home-authentic-2026-2027": {
   "ok": true,
@@ -2013,16 +2016,19 @@
   "moneda": "EUR"
  },
  "https://shop.fcaugsburg.de/FCA-Heimtrikot-2627/products/2058": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://shop.fcaugsburg.de/FCA-Ausw%C3%A4rtstrikot-2627/products/2087": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://shop.fcaugsburg.de/FCA-Ausweichtrikot-2627/products/1859": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://www.bayer04.de/de-de/shop/product/heimtrikot-nb-erwachsene-26-27/33694725": {
   "ok": false,
@@ -2124,36 +2130,44 @@
   "motivo": "no encuentro el precio"
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Heim-2627-rot/products/6974": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 84.95,
+  "moneda": "EUR"
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Ausw%C3%A4rts-2627-wei%C3%9F/products/6987": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 84.95,
+  "moneda": "EUR"
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-3rd-2627-schwarz/products/6994": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 84.95,
+  "moneda": "EUR"
  },
  "https://shop.hsv.de/adidas-Heimtrikot-2627/products/14284": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 99.95,
+  "moneda": "EUR"
  },
  "https://shop.hsv.de/adidas-Ausw%C3%A4rtstrikot-2627/products/14350": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 99.95,
+  "moneda": "EUR"
  },
  "https://shop.hsv.de/adidas-Ausweichtrikot-2627/products/14436": {
-  "ok": false,
-  "motivo": "UND_ERR_CONNECT_TIMEOUT"
+  "ok": true,
+  "ahora": 99.95,
+  "moneda": "EUR"
  },
  "https://shop.tsg-hoffenheim.de/de/product/000000000000104590/TSG-Heimtrikot%2026-27": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://shop.tsg-hoffenheim.de/de/product/000000000000104592/TSG-Ausw%C3%A4rtstrikot%2026-27": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://shop.tsg-hoffenheim.de/de/product/000000000000104594/TSG-Ausweichtrikot%2026-27": {
   "ok": false,
@@ -2218,17 +2232,17 @@
  },
  "https://shop.vfb.de/de/produkte/vfb-heimtrikot-26-27-262700": {
   "ok": true,
-  "ahora": 21,
+  "ahora": 89.99,
   "moneda": "EUR"
  },
  "https://shop.vfb.de/de/produkte/262703-vfb-auswaertstrikot-rot-26-27-262703": {
   "ok": true,
-  "ahora": 21,
+  "ahora": 89.99,
   "moneda": "EUR"
  },
  "https://shop.vfb.de/de/produkte/vfb-auswaertstrikot-gold-26-27-262706": {
   "ok": true,
-  "ahora": 21,
+  "ahora": 89.99,
   "moneda": "EUR"
  },
  "https://fanartikel.union-zeughaus.de/products/adidas-union-heimtrikot-26-27": {
@@ -2487,16 +2501,19 @@
   "pct": 30
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-thuis-2627": {
-  "ok": false,
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ahora": 84.99,
+  "moneda": "EUR"
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-uit-2627": {
-  "ok": false,
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ahora": 79.99,
+  "moneda": "EUR"
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-3e-2627": {
-  "ok": false,
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ahora": 79.99,
+  "moneda": "EUR"
  },
  "https://www.voetbalshop.nl/adidas-sc-cambuur-thuisshirt-2026-2027.html": {
   "ok": false,
