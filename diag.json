@@ -1,476 +1,158 @@
 {
- "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Home/Arsenal-adidas-26-27-Home-Shirt/p/MJZ3168": {
-  "estado": 200,
-  "final": "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Home/Arsenal-adidas-26-27-Home-Shirt/p/MJZ3168",
-  "largo": 378675,
-  "h1": 332595,
-  "ld": [
-   " { \"@context\": \"http://www.schema.org\", \"@type\": \"product\", \"gtin8\" : \"\", \"brand\": \"Adidas\", \"name\": \"Arsenal adidas 26/27 Home Shirt\", \"sku\": \"MJZ3168\", \"image\": \"https://cdn.media.amplience.net/i/ArsenalDirect/mjz3168_f?$120x130$&.jpg\", \"offers\": { \"@type\": \"Offer\", \"price\": \"100\", \"priceCurrency\": \"USD\", \"availability\": \"inStock\", \"url\": \"/Football-Shirts-and-Kit/Home/Arsenal-adidas-26-27-Home-Shirt/p/MJZ3168\", \"itemOffered\": \"Arsenal adidas 26/27 Home Shirt\" } } "
+ "https://boutique.rclens.fr/": {
+  "venta": [
+   "https://boutique.rclens.fr/c/promotions"
   ],
-  "s": [
+  "n": 88,
+  "lista": "https://boutique.rclens.fr/c/promotions",
+  "tarjeta": "lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==\" class=\"mb-2\"><!----><div class=\"product-ribbon\"><div class=\"bg-red-700 absolute top-0 left-0 z-10 px-2 py-1 text-white text-xs font-semibold uppercase\">Promo -30%</div></div><div class=\"relative z-20 mt-auto text-center\"><div class=\"product-title xxtext-sm text-base leading-none font-stereonic text-gray-800\"><div>BODY BEBE ML LES GRANDES DATES DU RC LENS</div></div><div class=\"tracking-normal\"><div><span class=\"mr-2 text-gray-500 line-through\">15,90 €</span><span class=\"text-base font-bold text-red-700\">11,13 €</span></div></div></div></a><a href=\"/p/pret-a-porter/univers-bebe/pyjama-bebe-les-grandes-dates-du-rc-lens\" class=\"xborder group relative mb-",
+  "prod": [
    [
-    10569,
-    "push({ 'awinMerchantId': \"122934\" }); // Product details page impressions dataLayer.push({ 'ecommerce': { 'currencyCode': 'USD', 'impressions': [ { 'name': \"Arsenal adidas 26/27 Home Shirt\", 'base_sku': 'MJZ3168', 'id': 'MJZ3168', 'price': 100.0, 'gbp_price': 85.00, 'list': 'Product details' } ] } }); </script> <script type=\"text/javascript\"> window.dataLayer = window.dataLayer || []; dataLayer.push( { \"ecommerce\": { \"detail\": { \"actionField\": {}, \"product"
+    "https://boutique.rclens.fr/p/pret-a-porter/univers-bebe/pyjama-bebe-les-grandes-dates-du-rc-lens",
+    8466,
+    [
+     [
+      16619,
+      " LENS</h1><div class=\"mt-3\" data-v-9da51f99><h2 class=\"sr-only\" data-v-9da51f99>Prix</h2><div class=\"text-3xl tracking-tight font-semibold text-gray-700\" data-v-9da51f99><div class=\"tracking-normal\" data-v-9da51f99><div><span class=\"text-lg font-normal text-gray-700 mr-2 text-gray-500 line-through\">19,90 €</span><span class=\"text-3xl font-semibold text-red-700\">13,93 €</span></div></div></div><p class=\"text-sm font-medium text-gray-500\" data-v-9da51f99>TTC</p></div><div class=\"mt-6\" data-v-9da51f99><h3 class=\"sr-only\" data-v-9da51f99>Description</h3><div cla"
+     ],
+     [
+      53842,
+      "51,432,544],{\"id\":15,\"code\":16,\"reference\":16,\"name\":17,\"shortcut\":18,\"description\":18,\"href\":19,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":21,\"children\":22},\"0d10da42-ae0f-4cc4-9fef-589a439354de\",\"OFF\",\"TENUES DE MATCH\",null,\"/c/tenues-de-match\",true,38,[23,50,73,96,119,141,150],{\"id\":24,\"code\":25,\"reference\":26,\"name\":27,\"shortcut\":28,\"description\":18,\"href\":29,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":30,\"child"
+     ]
+    ]
    ],
    [
-    11152,
-    "\", \"category\": \"\", \"variant\": \"\", \"coupon\": \"\" } ] }, \"type\": \"productDetail\", \"currencyCode\": \"USD\" } }); </script> <script type=\"text/javascript\"> window.dataLayer = window.dataLayer || []; dataLayer.push( { \"event\": \"view_item\", \"ecommerce\": { \"gbp_value\": 85.00, \"currency\": \"USD\", \"value\": 100.00, \"items\": [ { \"item_name\": \"Arsenal adidas 26/27 Home Shirt\", \"item_id\": \"MJZ3168\", \"price\": 100.00, \"item_price_gbp\": 85.00, \"discount\": 0.00, \"item_discount"
-   ],
-   [
-    329864,
-    "nQualifiers\": [ { \"value\": \"2XL\" } ] } , { \"code\": \"MJZ31680060-3XL\", \"stock\": { \"stockLevel\": 0 }, \"backorderData\": { \"isEnabled\": false, \"message\": \"\" }, \"variantOptionQualifiers\": [ { \"value\": \"3XL\" } ] } ], \"price\": { \"value\": \"100.0\", \"formattedValue\": \"$100.00\", \"wasPrice\": \"\", \"formattedWasPrice\": \"\", \"currencyIso\": \"USD\", \"roundedValue\": \"100.0\", \"gbpPrice\": \"85.00\" }, \"stock\": { \"stockLevel\": 0, \"stockLevelStatus\": {\"code\": \"outOfStock\"} }, \"image"
-   ],
-   [
-    330146,
-    "\", \"formattedWasPrice\": \"\", \"currencyIso\": \"USD\", \"roundedValue\": \"100.0\", \"gbpPrice\": \"85.00\" }, \"stock\": { \"stockLevel\": 0, \"stockLevelStatus\": {\"code\": \"outOfStock\"} }, \"images\": [], \"preOrder\": false, \"dispatchedDate\": \"\", \"selectedSize\": \"\", \"gbpPrice\": \"85.00\", \"membersPromotion\": { \"name\": \"\", \"isFired\": \"\", \"messageFired\": \"\", \"messageNotFired\": \"\" }, \"promotionalDiscountPrice\": { \"value\": \"\", \"formattedValue\": \"\", \"roundedValue\": \"\" }, \"isCustomPe"
-   ],
-   [
-    333114,
-    "\"peer typography--body1-bold min-h-8 [&.js-skeleton-hide>div:first-child]:hidden\"> <div class=\"text-transparent opacity-0\"> <input type=\"hidden\" value=\"\" id=\"prevPriceValue\" /> <input type=\"hidden\" value=\"\" id=\"producthiddenprevprice\" /> <span class=\"major\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span "
-   ],
-   [
-    333339,
-    "revprice\" /> <span class=\"major\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> $100.00</span> <span style=\"display: none;\"> </span> <span style=\"display: none;\"> </span> <input type=\"hidden\" value='$100.00' name=\"basicPrice\" id=\"basicPrice\"> </div> </div> <div class=\"animate-puls"
-   ],
-   [
-    342862,
-    " class=\"flex gap-[15px] overflow-hidden\"> <div class=\"flex flex-col gap-4 shrink-0 overflow-hidden w-[calc((100%_-_11.25px)_/_1.75)] md:w-[calc((100%_-_46.5px)_/_4.1)]\"> <div class=\"relative border border-grey-EDEFF1 before:content[''] before:block before:pt-[115.71%] w-full bg-grey-E1E1E1\"></div> <div> <div class=\"typography--body3 leading-5 line-clamp-2 min-h-10 bg-grey-E1E1E1\">Name Name Name Name Name Name Name Name Name</div> <div class=\"typography--bo"
-   ],
-   [
-    343331,
-    "bg-grey-E1E1E1\">Price</div> </div> </div> <div class=\"flex flex-col gap-4 shrink-0 overflow-hidden w-[calc((100%_-_11.25px)_/_1.75)] md:w-[calc((100%_-_46.5px)_/_4.1)]\"> <div class=\"relative border border-grey-EDEFF1 before:content[''] before:block before:pt-[115.71%] w-full bg-grey-E1E1E1\"></div> <div> <div class=\"typography--body3 leading-5 line-clamp-2 min-h-10 bg-grey-E1E1E1\">Name Name Name Name Name Name Name Name Name</div> <div class=\"typography--bo"
-   ],
-   [
-    343814,
-    "\">Price</div> </div> </div> <div class=\"flex flex-col gap-4 shrink-0 overflow-hidden w-[calc((100%_-_11.25px)_/_1.75)] md:w-[calc((100%_-_46.5px)_/_4.1)] max-md:hidden\"> <div class=\"relative border border-grey-EDEFF1 before:content[''] before:block before:pt-[115.71%] w-full bg-grey-E1E1E1\"></div> <div> <div class=\"typography--body3 leading-5 line-clamp-2 min-h-10 bg-grey-E1E1E1\">Name Name Name Name Name Name Name Name Name</div> <div class=\"typography--bo"
-   ],
-   [
-    344297,
-    "\">Price</div> </div> </div> <div class=\"flex flex-col gap-4 shrink-0 overflow-hidden w-[calc((100%_-_11.25px)_/_1.75)] md:w-[calc((100%_-_46.5px)_/_4.1)] max-md:hidden\"> <div class=\"relative border border-grey-EDEFF1 before:content[''] before:block before:pt-[115.71%] w-full bg-grey-E1E1E1\"></div> <div> <div class=\"typography--body3 leading-5 line-clamp-2 min-h-10 bg-grey-E1E1E1\">Name Name Name Name Name Name Name Name Name</div> <div class=\"typography--bo"
-   ],
-   [
-    344780,
-    "\">Price</div> </div> </div> <div class=\"flex flex-col gap-4 shrink-0 overflow-hidden w-[calc((100%_-_11.25px)_/_1.75)] md:w-[calc((100%_-_46.5px)_/_4.1)] max-md:hidden\"> <div class=\"relative border border-grey-EDEFF1 before:content[''] before:block before:pt-[115.71%] w-full bg-grey-E1E1E1\"></div> <div> <div class=\"typography--body3 leading-5 line-clamp-2 min-h-10 bg-grey-E1E1E1\">Name Name Name Name Name Name Name Name Name</div> <div class=\"typography--bo"
+    "https://boutique.rclens.fr/p/pret-a-porter/univers-bebe/body-bebe-ml-les-grandes-dates-du-rc-lens",
+    8524,
+    [
+     [
+      16684,
+      " LENS</h1><div class=\"mt-3\" data-v-9da51f99><h2 class=\"sr-only\" data-v-9da51f99>Prix</h2><div class=\"text-3xl tracking-tight font-semibold text-gray-700\" data-v-9da51f99><div class=\"tracking-normal\" data-v-9da51f99><div><span class=\"text-lg font-normal text-gray-700 mr-2 text-gray-500 line-through\">15,90 €</span><span class=\"text-3xl font-semibold text-red-700\">11,13 €</span></div></div></div><p class=\"text-sm font-medium text-gray-500\" data-v-9da51f99>TTC</p></div><div class=\"mt-6\" data-v-9da51f99><h3 class=\"sr-only\" data-v-9da51f99>Description</h3><div cla"
+     ],
+     [
+      54495,
+      "51,432,544],{\"id\":15,\"code\":16,\"reference\":16,\"name\":17,\"shortcut\":18,\"description\":18,\"href\":19,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":21,\"children\":22},\"0d10da42-ae0f-4cc4-9fef-589a439354de\",\"OFF\",\"TENUES DE MATCH\",null,\"/c/tenues-de-match\",true,38,[23,50,73,96,119,141,150],{\"id\":24,\"code\":25,\"reference\":26,\"name\":27,\"shortcut\":28,\"description\":18,\"href\":29,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":30,\"child"
+     ]
+    ]
    ]
   ]
  },
- "https://tienda.cordobacf.com/es/equipaciones-oficiales/738-2844-camiseta-primera-equipacion-2627.html": {
-  "estado": 202,
-  "final": "https://tienda.cordobacf.com/es/equipaciones-oficiales/738-2844-camiseta-primera-equipacion-2627.html",
-  "largo": 382,
-  "h1": -1,
-  "ld": [],
-  "s": []
- },
- "https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027": {
-  "estado": 200,
-  "final": "https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027",
-  "largo": 134375,
-  "h1": 9085,
-  "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@id\":\"https://boutique.rclens.fr/#website\",\"@type\":\"WebSite\",\"inLanguage\":\"fr\",\"name\":\"rcl-commerce-front\",\"url\":\"https://boutique.rclens.fr/\"},{\"@id\":\"https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027#webpage\",\"@type\":\"WebPage\",\"description\":\"Maillot Réplica Domicile Adulte Homme 2026-2027. Manches courtes. Matière : 100% polyester recyclé. Flocage Joueur ou personnalisé en supplément.\",\"name\":\"MAILLOT REPLICA DOMICILE ADULTE HOMME 2026-2027\",\"url\":\"https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027\",\"isPartOf\":{\"@id\":\"https://boutique.rclens.fr/#website\"},\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027\"]}]}]}"
+ "https://shop.scfreiburg.com/": {
+  "venta": [
+   "https://shop.scfreiburg.com/Sale/categories/47?locale=de"
   ],
-  "s": [
+  "n": 72,
+  "lista": "https://shop.scfreiburg.com/Sale/categories/47?locale=de",
+  "tarjeta": "con-star-full\"></span> <span class=\"icon-star-full\"></span> <span class=\"icon-star-full\"></span> <span class=\"icon-star-full\"></span> <span class=\"icon-star-full\"></span> </span> <span>(21)</span> </div> <div class=\"bullet-points\"> <ul> <li>SC&#32;Freiburg&#32;Fleecejacke&#32;&#8222;Wappen&#8220;</li> <li>Dezentes&#32;Logo&#32;vorne</li> <li>Reflektierendes&#32;Detail&#32;am&#32;R&#252;cken</li> <li>seitliche&#32;Eingrifftaschen</li> </ul> </div> <span class=\"price\"> <span class=\"crossed\">€&#32;59,95</span> <span class=\"has-crossed-price\">&#32;€&#32;40,00</span> </span> <div class=\"label\"> <span class=\"label sale\"> <span>SALE</span> </span> </div> </a><div class=\"hover\"> <div class=\"row\"> <div cla",
+  "prod": [
    [
-    22350,
-    "LLOT REPLICA DOMICILE ADULTE HOMME 2026-2027</h1><div class=\"mt-3\" data-v-9da51f99><h2 class=\"sr-only\" data-v-9da51f99>Prix</h2><div class=\"text-3xl tracking-tight font-semibold text-gray-700\" data-v-9da51f99><div class=\"tracking-normal\" data-v-9da51f99><span>100,00 €</span></div></div><p class=\"text-sm font-medium text-gray-500\" data-v-9da51f99>TTC</p></div><div class=\"mt-6\" data-v-9da51f99><h3 class=\"sr-only\" data-v-9da51f99>Description</h3><div class=\"s"
-   ],
-   [
-    30032,
-    "iv class=\"xml-4 flex items-center justify-center px-3 py-3\"><!--[--><div class=\"text-xl tracking-tight text-gray-900 font-stereonic-l\" data-v-9da51f99> TOTAL TTC : <div class=\"tracking-normal\" data-v-9da51f99><span class=\"text-3xl text-red-700 font-stereonic\">100,00 €</span></div></div><!--]--></div></div></form><!----><!----><p class=\"relative mt-4 text-xs tracking-tight text-gray-400 pl-8\" data-v-9da51f99> ATTENTION : les produits floqués ou personnalisé"
-   ],
-   [
-    63556,
-    "16,\"name\":17,\"shortcut\":18,\"description\":18,\"href\":19,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":21,\"children\":22},\"0d10da42-ae0f-4cc4-9fef-589a439354de\",\"OFF\",\"TENUES DE MATCH\",null,\"/c/tenues-de-match\",true,38,[23,50,73,96,119,141,150],{\"id\":24,\"code\":25,\"reference\":26,\"name\":27,\"shortcut\":28,\"description\":18,\"href\":29,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":30,\"ch"
-   ],
-   [
-    64854,
-    "cut\":55,\"description\":18,\"href\":56,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":57,\"children\":58},\"5d7d0a17-70c4-4af2-ae06-1016c1c9b101\",\"EXT\",\"OFF_EXT\",\"Tenues Extérieur\",\"Extérieur\",\"/c/tenues-de-match/exterieur\",2,[59,66],{\"id\":60,\"code\":34,\"reference\":61,\"name\":62,\"shortcut\":37,\"description\":18,\"href\":63,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":64,\"children\":65},\"8b"
-   ],
-   [
-    65785,
-    "e\":77,\"shortcut\":78,\"description\":18,\"href\":79,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":80,\"children\":81},\"64825d0d-ccff-40dd-a45d-f7bfd983e4e7\",\"THI\",\"OFF_THI\",\"Tenues Third\",\"Third\",\"/c/tenues-de-match/third\",3,[82,89],{\"id\":83,\"code\":34,\"reference\":84,\"name\":85,\"shortcut\":37,\"description\":18,\"href\":86,\"active\":20,\"meta_title\":18,\"meta_keywords\":18,\"meta_description\":18,\"image\":18,\"sort\":87,\"children\":88},\"6e"
-   ],
-   [
-    97422,
-    " Réplica Domicile Adulte Homme 2026-2027. Manches courtes. Matière : 100% polyester recyclé. Flocage Joueur ou personnalisé en supplément.\",\"maillot-replica-domicile-adulte-homme-2026-2027\",false,\"published\",\"2026-06-01T07:25:00.000Z\",\"KF2645\",\"ADIDAS FRANCE\",83.33,100,\"none\",{\"bloc\":18,\"location\":18,\"art1_code\":18,\"art2_code\":18,\"art3_code\":18,\"art4_code\":18,\"art5_code\":18,\"art6_code\":18,\"art7_code\":18,\"art8_code\":18,\"art9_code\":18,\"dim1_code\":794,\"dim2_c"
+    "https://shop.scfreiburg.com/SC-Freiburg-Fleecejacke-Wappen-schwarz/products/8103?categoryId=47&locale=de",
+    44897,
+    [
+     [
+      45835,
+      "32;100&#32;&#37;&#32;Polyester</li> </ul> <form action=\"https://shop.scfreiburg.com/app/shopping_cart.do\" method=\"post\" class=\"sizes\" id=\"addToShoppingCart\" autocomplete=\"off\"> <input type=\"hidden\" name=\"action\" value=\"AddToShoppingCartAjax\"/> <div class=\"price product\"> <span class=\"crossed\">€&#32;59,95</span> <span class=\"product-price has-crossed-price\">&#32;€&#32;40,00</span> </div> <div class=\"history-price original-price\" data-variantid=\"8103\"> <span class=\"history-price-text\">Ursprünglich:</span> <span class=\"history-price-crossed\">€&#32;59,95</span> <span "
+     ],
+     [
+      46218,
+      "</div> <div class=\"history-price original-price\" data-variantid=\"8103\"> <span class=\"history-price-text\">Ursprünglich:</span> <span class=\"history-price-crossed\">€&#32;59,95</span> <span class=\"red\">bis zu &#32;-33%</span> </div> <div class=\"price\" data-variantid=\"8109\"> <span class=\"crossed\">€&#32;59,95</span> <span class=\"product-price has-crossed-price\">€&#32;40,00</span> </div> <div class=\"note\" data-variantid=\"8109\"> inkl. MwSt. | zzgl. € 6,95 Versandkosten</div> <div class=\"available\" data-variantid=\"8109\"> Lieferzeit&#58;&#32;2&#45;3&#32;Werktage (inne"
+     ]
+    ]
    ]
   ]
  },
- "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Heim-2627-rot/products/6974": {
-  "estado": 200,
-  "final": "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Heim-2627-rot/products/6974",
-  "largo": 248031,
-  "h1": 87036,
-  "ld": [
-   " { \"@context\": \"http://schema.org\", \"@type\": \"Organization\", \"name\": \"Offizieller SC Freiburg-Fanshop\", \"logo\": \"https://shop.scfreiburg.com/images/logo.png\", \"url\": \"https://shop.scfreiburg.com\", \"contactPoint\": [ { \"@type\": \"ContactPoint\", \"email\": \"fanshop@scfreiburg.com\", \"contactType\": \"customer service\", \"telephone\": \"+49 761 38551-111\", \"url\": \"\" } ], \"potentialAction\": { \"@type\": \"SearchAction\", \"target\": \"https://shop.scfreiburg.com/app/navigation.do?action=Search&query={query}\", \"query-input\": \"required name=query\" } } ",
-   " { \"@context\": \"http://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [ { \"@type\": \"ListItem\", \"position\": 1, \"item\": { \"@id\": \"https://shop.scfreiburg.com\", \"name\": \"Offizieller SC Freiburg-Fanshop\" } }, { \"@type\": \"ListItem\", \"position\": 2, \"item\": { \"@id\": \"https://shop.scfreiburg.com/Trikots-Training/categories/2?locale=de\", \"name\": \"Trikots & Training\" } }, { \"@type\": \"ListItem\", \"position\": 3, \"item\": { \"@id\": \"https://shop.scfreiburg.com/Trikots-Training-Trikots-Hosen-und-Stutzen/categories/3?locale=de\", \"name\": \"Trikots, Hosen und Stutzen\" } }, { \"@type\": \"ListItem\", \"position\": 4, \"item\": { \"@id\": \"https://shop.scfreiburg.com/SC-Freiburg-Trikot-Heim-2627-rot/products/6974?locale=de\", \"name\": \"SC Freiburg Trikot Heim 26\\/27 rot\" } } ] } ",
-   " { \"@context\": \"http://schema.org/\", \"@type\": \"Product\", \"name\": \"SC Freiburg Trikot Heim 26\\/27 rot\", \"image\": \"https://e591dcd21c.edge.storage/res/product_200/SC-Freiburg-Trikot-Heim-2627-rot---8e02c929-fba7-4e85-b71f-efafcd670914.jpg\", \"description\": \"<style><!--\\r\\na {\\r\\n text-decoration: none;\\r\\n color: #464feb;\\r\\n}\\r\\ntr th, tr td {\\r\\n border: 1px solid #e6e6e6;\\r\\n}\\r\\ntr th {\\r\\n background-color: #f5f5f5;\\r\\n}\\r\\n--><\\/style>\\r\\n<div>\\r\\n<p>Das <strong>SC Freiburg Heimtrikot 2026\\/27<\\/strong> pr\\u00E4sentiert sich in den traditionellen Vereinsfarben Rot und Wei\\u00DF und verbindet einen klassischen Streifen-Look mit modernen Designelementen. Das authentische Trikot f\\u00FCr alle Fans, die ihre Verbundenheit zum Sport-Club Freiburg auf und neben dem Platz zeigen m\\u00F6chten.<\\/p>\\r\\n<h3>Klassisches Streifen-Design in moderner Interpretation<\\/h3>\\r\\n<p>Das Heimtrikot setzt auf markante vertikale rot-wei\\u00DFe Streifen, die sich \\u00FCber die Vorderseite und den unteren Bereich des Trikots erstrecken. Die unterschiedlich breiten Linien werden durch kantige, geometrische Elemente aufgelockert und verleihen dem Design zus\\u00E4tzliche Dynamik. Das Ergebnis ist eine moderne Interpretation des klassischen SC Freiburg Heimtrikots mit einem unverwechselbaren Charakter.<\\/p>\\r\\n<h3>Details und Akzente<\\/h3>\\r\\n<p>Die Vorderseite wird von den rot-wei\\u00DFen Streifen dominiert, w\\u00E4hrend \\u00C4rmel, Schultern und Seitenpartien in kr\\u00E4ftigem Rot gehalten sind und ",
-   " { \"@context\": \"http://schema.org\", \"@type\": \"WebSite\", \"url\": \"https://shop.scfreiburg.com\", \"name\": \"Offizieller SC Freiburg-Fanshop\", \"description\": \"Finde unsere Produkte\", \"publisher\": \"004gmbh\", \"potentialAction\": { \"@type\": \"SearchAction\", \"target\": \"https://shop.scfreiburg.com/app/navigation.do?action=Search&query={query}\", \"query-input\": \"required name=query\" } } "
+ "https://shop.acmonza.com/": {
+  "venta": [],
+  "n": 21
+ },
+ "https://www.empolifc.it/": {
+  "venta": [],
+  "n": 62
+ },
+ "https://shop.vfb.de/de": {
+  "venta": [
+   "https://shop.vfb.de/de/sale"
   ],
-  "s": [
-   [
-    104139,
-    ": 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot', headerExtension: 'rot', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot---8e02c929-fba7-4e85-b71f-efafcd670914.jpg', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot---8e02c929-fba7-4e85-b71f-efafcd670914.jpg', resourc"
-   ],
-   [
-    104967,
-    "iveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot 2XL', headerExtension: 'rot 2XL', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-2XL---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-2XL---ni.gif', resource100: 'https:\\/\\/e591dcd21c.ed"
-   ],
-   [
-    105713,
-    "iveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot 3XL', headerExtension: 'rot 3XL', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-3XL---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-3XL---ni.gif', resource100: 'https:\\/\\/e591dcd21c.ed"
-   ],
-   [
-    106453,
-    " { deliveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot L', headerExtension: 'rot L', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-L---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-L---ni.gif', resource100: 'https:\\/\\/e591dcd21c.edge"
-   ],
-   [
-    107787,
-    " { deliveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot M', headerExtension: 'rot M', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-M---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-M---ni.gif', resource100: 'https:\\/\\/e591dcd21c.edge"
-   ],
-   [
-    108519,
-    " { deliveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot S', headerExtension: 'rot S', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-S---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-S---ni.gif', resource100: 'https:\\/\\/e591dcd21c.edge"
-   ],
-   [
-    109254,
-    "deliveryNote: 'Lieferzeit: 2-3 Werktage', deliveryTime: 1, header: 'SC Freiburg Trikot Heim 26\\/27 rot XL', headerExtension: 'rot XL', image: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_100\\/SC-Freiburg-Trikot-Heim-2627-rot-XL---ni.gif', priceFormatted: '84,95', pricePlain: '84.95', priceNetto: '71.39', resource50: 'https:\\/\\/e591dcd21c.edge.storage\\/res\\/product_50\\/SC-Freiburg-Trikot-Heim-2627-rot-XL---ni.gif', resource100: 'https:\\/\\/e591dcd21c.edg"
-   ],
-   [
-    130574,
-    "te Größe wählen\"> <option value=\"\">Bitte Größe wählen</option> <option data-variantid=\"6979\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Freiburg&#32;Trikot&#32;Heim&#32;26&#47;27&#32;rot&#32;S\" data-id=\"EM001989-001-S\" data-price=\"84.95\" data-price-netto=\"71.39\" data-variant=\"S\" data-stock-alert=\"false\" value=\"S\">S</option><option data-variantid=\"6978\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Frei"
-   ],
-   [
-    130865,
-    " data-variant=\"S\" data-stock-alert=\"false\" value=\"S\">S</option><option data-variantid=\"6978\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Freiburg&#32;Trikot&#32;Heim&#32;26&#47;27&#32;rot&#32;M\" data-id=\"EM001989-001-M\" data-price=\"84.95\" data-price-netto=\"71.39\" data-variant=\"M\" data-stock-alert=\"false\" value=\"M\">M</option><option data-variantid=\"6977\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Frei"
-   ],
-   [
-    131156,
-    " data-variant=\"M\" data-stock-alert=\"false\" value=\"M\">M</option><option data-variantid=\"6977\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Freiburg&#32;Trikot&#32;Heim&#32;26&#47;27&#32;rot&#32;L\" data-id=\"EM001989-001-L\" data-price=\"84.95\" data-price-netto=\"71.39\" data-variant=\"L\" data-stock-alert=\"false\" value=\"L\">L</option><option data-variantid=\"6980\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Frei"
-   ],
-   [
-    131449,
-    "ata-variant=\"L\" data-stock-alert=\"false\" value=\"L\">L</option><option data-variantid=\"6980\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Freiburg&#32;Trikot&#32;Heim&#32;26&#47;27&#32;rot&#32;XL\" data-id=\"EM001989-001-XL\" data-price=\"84.95\" data-price-netto=\"71.39\" data-variant=\"XL\" data-stock-alert=\"false\" value=\"XL\">XL</option><option data-variantid=\"6975\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;F"
-   ],
-   [
-    131747,
-    "ariant=\"XL\" data-stock-alert=\"false\" value=\"XL\">XL</option><option data-variantid=\"6975\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#32;Freiburg&#32;Trikot&#32;Heim&#32;26&#47;27&#32;rot&#32;2XL\" data-id=\"EM001989-001-2XL\" data-price=\"84.95\" data-price-netto=\"71.39\" data-variant=\"2XL\" data-stock-alert=\"false\" value=\"2XL\">2XL</option><option data-variantid=\"6976\" data-am=\"1\" data-moq=\"1\" data-maxoq=\"99\" data-scv=\"0\" data-name=\"SC&#3"
-   ]
-  ]
+  "n": 116,
+  "lista": "https://shop.vfb.de/de/sale",
+  "tarjeta": "ssages\\\",\\\"translations\\\":{\\\"de\\\":\\\"Rechnungsadresse\\\",\\\"en\\\":\\\"Billing Address\\\"}},{\\\"key\\\":\\\"birthday_form.birthday_party.package_1\\\",\\\"type\\\":\\\"simple\\\",\\\"domain\\\":\\\"messages\\\",\\\"translations\\\":{\\\"de\\\":\\\"Geburtstagstyp VfB-Kindergeburtstag Basic (299,00€)\\\",\\\"en\\\":\\\"Birthday type VfB children's birthday party Basic (€299.00)\\\"}},{\\\"key\\\":\\\"birthday_form.birthday_party.package_2\\\",\\\"type\\\":\\\"simple\\\",\\\"domain\\\":\\\"messages\\\",\\\"translations\\\":{\\\"de\\\":\\\"Geburtstagstyp VfB-Kindergeburtstag Basic (299,00€) \\u0026 Fritzle Auftritt (+150,00€)\\\",\\\"en\\\":\\\"Birthday type VfB children's birthday party Basic (€299.00) \\u0026 Fritzle appearance (+€150.00)\\\"}},{\\\"key\\\":\\\"birthday_form.birt",
+  "prod": []
  },
- "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-home-20262027": {
-  "estado": 200,
-  "final": "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-home-20262027",
-  "largo": 179315,
-  "h1": 4275,
-  "ld": [
-   " {\"@context\":\"https:\\/\\/schema.org\\/\",\"@type\":\"Product\",\"name\":\"Maglia Uomo Nike AC Monza Home 2026\\/2027\",\"description\":\"<p>Maglia da gioco da uomo Nike AC Monza Home 2026\\/2027<\\/p>\\r\\n<p>IU3466-MONZA<\\/p>\",\"url\":\"https:\\/\\/shop.acmonza.com\\/maglia-uomo-nike-ac-monza-home-20262027\",\"sku\":\"IU3466-MONZA-PERS-6\",\"categories\":\"KIT GARA, SENIOR\",\"image\":[\"https:\\/\\/shop.acmonza.com\\/storage\\/product\\/1492\\/HApnHxPMx6xkNejleO1QEKCkVpzCzHkZJUHZboar.webp\",\"https:\\/\\/shop.acmonza.com\\/storage\\/product\\/1492\\/NyXUxzKuyRvf5kjGWOyBcBTSFBVqAmu8jzrFrrw1.webp\"]} "
+ "https://shop.werder.de/": {
+  "venta": [
+   "https://shop.werder.de/sale.html/"
   ],
-  "s": [
-   [
-    100907,
-    "l\":\"XXL\",\"swatch_value\":null,\"products\":[1498]}]}],\"index\":{\"1494\":{\"31\":33,\"34\":19},\"1495\":{\"31\":33,\"34\":18},\"1496\":{\"31\":33,\"34\":17},\"1497\":{\"31\":33,\"34\":20},\"1498\":{\"31\":33,\"34\":22}},\"variant_prices\":{\"1494\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1495\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted"
-   ],
-   [
-    101116,
-    "\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1495\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1496\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1497\":{\"regular\":{\"price\":\"72.0900\""
-   ],
-   [
-    101336,
-    "\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1496\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1497\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1498\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted"
-   ],
-   [
-    101545,
-    "\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}},\"1498\":{\"regular\":{\"price\":\"72.0900\",\"formatted_price\":\"72,09\\u00a0\\u20ac\"},\"final\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}}},\"variant_images\":{\"1494\":[{\"small_image_url\":\"https:\\/\\/shop.acmonza.com\\/cache\\/small\\/product\\/1494\\/ogwXE1hh20IvNi4enqyvTcoeg6yqU9IATmtiB6CS.webp\",\"medium_image_url\":\"https:\\/"
-   ],
-   [
-    104258,
-    "XQGO.webp\",\"original_image_url\":\"https:\\/\\/shop.acmonza.com\\/cache\\/original\\/product\\/1498\\/SxYl9hMpelESmqerKrupQtmqOScFJ8GlK5AOXQGO.webp\"}]},\"variant_videos\":{\"1494\":[],\"1495\":[],\"1496\":[],\"1497\":[],\"1498\":[]},\"regular\":{\"price\":\"84.9000\",\"formatted_price\":\"84,90\\u00a0\\u20ac\"}}, childAttributes: [], possibleOptionVariant: null, selectedOptionVariant: '', galleryImages: [], personalizationAmount: 0, } }, mounted() { this.$emitter.on('personalization-price"
-   ],
-   [
-    158054,
-    "-xl\"> Maglia Uomo Nike AC Monza Home 2026/2027 </h1> </div> <!-- Rating --> <!-- Pricing --> <p class=\"mt-[22px] flex items-center gap-2.5 text-2xl !font-medium max-sm:mt-2 max-sm:gap-x-2.5 max-sm:gap-y-0 max-sm:text-lg\"> <p class=\"final-price font-semibold\"> 84,90 € </p> </p> <p class=\"mt-6 text-lg text-zinc-500 max-sm:mt-1.5 max-sm:text-sm\"> <p>Vuoi la <a href=\"https://shop.acmonza.com/Personalizzazione-PATCH-SERIE-A-2026-2027-S-SERIEAENILIVE\">Patch Seri"
-   ]
-  ]
+  "n": 34,
+  "lista": "https://shop.werder.de/sale.html/",
+  "tarjeta": "ria-label=\"Gefilterte Produkte\"> <ul class=\"productGrid\"> <li class=\"product\"> <product-card entity-id=\"46977\" image-url=\"https://cdn11.bigcommerce.com/s-csm4gizbry/images/stencil/640w/products/46977/90910/werder-bremen-torwarttrikot_grau_2025_26_-2-26-10005-1897902300_2__98087.1788520896.jpg?c=1\" image-alt=\"Torwarttrikot grau rot schwarz mit gelben Akzenten\" name=\"Torwarttrikot Grau 2025/26\" url=\"https://shop.werder.de/torwarttrikot-grau-202526.html\" from-price=\"\" currency=\"EUR\" default-price=\"49.95\" sales-price=\"39.95\" best-price-label=\"30-Tage-Bestpreis:\" product=\"{&quot;id&quot;:46977,&quot;sku&quot;:&quot;26-10005&quot;,&quot;name&quot;:&quot;Torwarttrikot ",
+  "prod": []
  },
- "https://www.empolifc.it/prd/MGH-26-27/maglia-gara-home-empoli-fc-202627-kombat-maglia-gara-home-empoli-fc-202627-kombat": {
-  "estado": 200,
-  "final": "https://www.empolifc.it/prd/MGH-26-27/maglia-gara-home-empoli-fc-202627-kombat-maglia-gara-home-empoli-fc-202627-kombat",
-  "largo": 85195,
-  "h1": 47691,
-  "ld": [
-   " { \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"url\": \"https://www.empolifc.it\", \"creator\": { \"@type\": \"Organization\", \"name\": \"Genetrix S.r.l.\", \"url\": \"https://www.genetrix.it\" } } "
+ "https://www.feanstoreonline.nl/": {
+  "venta": [
+   "https://www.feanstoreonline.nl/shop/sale"
   ],
-  "s": [
+  "n": 44
+ },
+ "https://www.az.nl/webshop": {
+  "venta": [],
+  "n": 87,
+  "lista": "https://www.az.nl/webshop",
+  "tarjeta": "iv> </div> <div class=\"swiper-container\"> <ul class=\"columns swiper-wrapper card-list-columns-items\"> <li class=\"column swiper-slide\"> <div class=\"product-card js-product-prices js-analytics-select_item js-analytics-view_item_list\" data-analytics-currency=\"EUR\" data-analytics-item_list_name=\"Wedstrijdcollectie\" data-analytics-items=\"[{&quot;item_id&quot;:&quot;610600&quot;,&quot;item_name&quot;:&quot;Warming Up Shirt Thuis 26/27&quot;,&quot;discount&quot;:0,&quot;index&quot;:1,&quot;price&quot;:49.99}]\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;47,49&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;2,50&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quo",
+  "prod": [
    [
-    50717,
-    "tro</a></p> <!-- qui posso personalizzare il prodotto con dati specifici del client_name, come gli attributi aggiuntivi della tabella --> <div class='combinazioni-prod-combo'> <div class='prezzo_prodotto'> <span class='cont_prezzo'> €<span class='span_prezzo'>85.00</span> </span> </div> <label for='variante_TAGLIA'>Taglia</label> <select class='select_variante' id='variante_TAGLIA' name='code'> <option value='-' data-cb_id='103940' data-variante_tipo_id='T"
+    "https://www.az.nl/webshop/p/warming-up-shirt-thuis-2627",
+    31276,
+    [
+     [
+      47479,
+      "js-analytics-view_item_list\" data-analytics-currency=\"EUR\" data-analytics-item_list_name=\"Andere fans bekeken ook\" data-analytics-items=\"[{&quot;item_id&quot;:&quot;610554&quot;,&quot;item_name&quot;:&quot;Wedstrijdshirt Thuis 26/27&quot;,&quot;discount&quot;:0,&quot;index&quot;:1,&quot;price&quot;:84.99}]\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;80,74&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;4,25&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot"
+     ],
+     [
+      51413,
+      "-analytics-view_item_list\" data-analytics-currency=\"EUR\" data-analytics-item_list_name=\"Andere fans bekeken ook\" data-analytics-items=\"[{&quot;item_id&quot;:&quot;610600&quot;,&quot;item_name&quot;:&quot;Warming Up Shirt Thuis 26/27&quot;,&quot;discount&quot;:0,&quot;index&quot;:2,&quot;price&quot;:49.99}]\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;47,49&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;2,50&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;44,99&quot;,&quot;discountPercentage&quot"
+     ]
+    ]
    ]
   ]
  },
- "https://shop.vfb.de/de/produkte/vfb-heimtrikot-26-27-262700": {
-  "estado": 200,
-  "final": "https://shop.vfb.de/de/produkte/vfb-heimtrikot-26-27-262700",
-  "largo": 1033516,
-  "h1": 51518,
-  "ld": [],
-  "s": [
-   [
-    67203,
-    "class=\"font-bold\">Verfügbar</span> <!-- -->- Versandfertig innerhalb von 1-3 Werktagen</p></div><div class=\"mt-4\"><div><div class=\"flex flex-col\"><div class=\"mb-2\"><span class=\"mr-1 font-black\">Dein Preis<!-- -->:</span><span class=\"text-sm font-black mt-0.5\">89,99 €</span></div><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-prima"
-   ],
-   [
-    67496,
-    "lex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">85,49 €</span></div></div><div class=\"text-xs font-light block mt-2\">inkl. gesetzl. MwSt. zzgl. Versandkosten</div></div></div><div class=\"w-full flex items-stretch gap-4 mt-10 mb-4\"><div class=\"w-ful"
-   ],
-   [
-    87395,
-    "700K\">VfB Kids Heimtrikot 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">69,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">66,49 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    94978,
-    "fB Torwarttrikot neongrün 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">85,49 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    102768,
-    " Torwarttrikot neonorange 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">85,49 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    109950,
-    "VfB Torwarttrikot schwarz 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">85,49 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    117722,
-    "\">VfB Auswärtstrikot gold 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">89,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">85,49 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    125212,
-    "imtrikot Champions League 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">99,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">94,99 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    132436,
-    "tstrikot Champions League 26/27</a><div class=\"border-t my-2\"></div><div class=\"flex flex-col gap-0.5 mb-4\"><div><div class=\"flex flex-col\"><div class=\"flex items-center\"><span class=\"mr-1\">Regulärer Preis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">99,99 €</span></div><div class=\"flex items-center text-primary\"><span class=\"mr-1\">Mitgliederpreis<!-- -->:</span><span class=\"text-sm font-bold mt-0.5\">94,99 €</span></div></div><span class=\"text-xs "
-   ],
-   [
-    770294,
-    "alue\\\":\\\"61099020000\\\"},{\\\"name\\\":\\\"careInstructions\\\",\\\"value\\\":\\\"\\\"},{\\\"name\\\":\\\"sustainability\\\",\\\"value\\\":\\\"\\\"},{\\\"name\\\":\\\"ingredientsProductDetails\\\",\\\"value\\\":\\\"\\\"}]}},\\\"variantData\\\":{\\\"list\\\":{\\\"color\\\":[\\\"grün\\\"]}},\\\"tags\\\":[],\\\"price\\\":{\\\"price\\\":\\\"89,99 EUR\\\",\\\"priceValue\\\":{\\\"scale\\\":4,\\\"zero\\\":false,\\\"positive\\\":true,\\\"negative\\\":false},\\\"currency\\\":{\\\"shortName\\\":\\\"EUR\\\",\\\"symbol\\\":\\\"€\\\",\\\"name\\\":\\\"Euro\\\"},\\\"originalPrice\\\":\\\"89,99 EUR\\\",\\\"s"
-   ],
-   [
-    770632,
-    "ative\\\":false},\\\"currency\\\":{\\\"shortName\\\":\\\"EUR\\\",\\\"symbol\\\":\\\"€\\\",\\\"name\\\":\\\"Euro\\\"},\\\"originalPrice\\\":\\\"89,99 EUR\\\",\\\"strikeThrough\\\":null,\\\"strikeThroughPercentage\\\":null,\\\"discount\\\":\\\"0\\\",\\\"calculatedBasePrice\\\":null,\\\"priceRules\\\":[]},\\\"memberPrice\\\":\\\"85,49 EUR\\\",\\\"standardPrice\\\":\\\"89,99 EUR\\\",\\\"images\\\":[{\\\"uuid\\\":\\\"56cc547f-239c-507a-992d-241973ee50a0\\\",\\\"path\\\":\\\"/Produktbilder/262712_VfB_Torwarttrikot_neongruen_26_27.jpg\\\",\\\"absolutePath\\\":\\\"h"
-   ],
-   [
-    776388,
-    "ue\\\":\\\"61099020000\\\"},{\\\"name\\\":\\\"careInstructions\\\",\\\"value\\\":\\\"\\\"},{\\\"name\\\":\\\"sustainability\\\",\\\"value\\\":\\\"\\\"},{\\\"name\\\":\\\"ingredientsProductDetails\\\",\\\"value\\\":\\\"\\\"}]}},\\\"variantData\\\":{\\\"list\\\":{\\\"color\\\":[\\\"orange\\\"]}},\\\"tags\\\":[],\\\"price\\\":{\\\"price\\\":\\\"89,99 EUR\\\",\\\"priceValue\\\":{\\\"scale\\\":4,\\\"zero\\\":false,\\\"positive\\\":true,\\\"negative\\\":false},\\\"currency\\\":{\\\"shortName\\\":\\\"EUR\\\",\\\"symbol\\\":\\\"€\\\",\\\"name\\\":\\\"Euro\\\"},\\\"originalPrice\\\":\\\"89,99 EUR\\\",\\\"s"
-   ]
-  ]
- },
- "https://shop.werder.de/trikots/trikot-home-2026-27.html/": {
-  "estado": 200,
-  "final": "https://shop.werder.de/trikots/trikot-home-2026-27.html/",
-  "largo": 159783,
-  "h1": 45365,
-  "ld": [
-   " { \"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [ { \"@type\": \"ListItem\", \"position\": 1, \"item\": { \"@id\": \"https:\\u002f\\u002fshop.werder.de\\u002f\", \"name\": \"Startseite\" } }, { \"@type\": \"ListItem\", \"position\": 2, \"item\": { \"@id\": \"https:\\u002f\\u002fshop.werder.de\\u002ftrikots.html\\u002f\", \"name\": \"Trikots\" } }, { \"@type\": \"ListItem\", \"position\": 3, \"item\": { \"@id\": \"https:\\u002f\\u002fshop.werder.de\\u002ftrikots\\u002ftrikot-home-2026-27.html\\u002f\", \"name\": \"Trikot Home 2026\\u002f27\" } } ] } "
+ "https://shop.tsg-hoffenheim.de/de/": {
+  "venta": [
+   "https://shop.tsg-hoffenheim.de/de/c/Sale-TSG"
   ],
-  "s": [
+  "n": 139,
+  "lista": "https://shop.tsg-hoffenheim.de/de/c/Sale-TSG",
+  "tarjeta": "1EUXlPVEpmVkZOSExVTmhjQzFHWVc1dGIzUnBkaTFNYVc1cmN5NXdibWN8ZWY5YjkzMzY5ZTNiOTgwYmIxNzhkZmEwZGQ4N2E1Yjg4NzYzOTU4OTQwYTZiY2Q4NTdlMWNiODUxNGY4NGNlYw 284w\" jsaction=\"load:;error:;\"><!----><!----><!----><!----><!----></cx-media></a><a class=\"cx-product-name\" href=\"/de/product/000000000000104292/TSG-Cap%20Fanmotiv\" jsaction=\"click:;\">TSG-Cap Fanmotiv</a><div class=\"cx-product-price-container\"><div class=\"cx-product-price\" aria-label=\"Produktpreis\"><div class=\"price-holder\"><del class=\"original-price\"> 19,95&nbsp;€ </del><span class=\"discounted-price\"> 12,00&nbsp;€ </span></div><!----><!----></div><!----></div><cx-variant-style-icons _nghost-ng-c446679548 ngh=\"36\"><!----></cx-variant-style-icons><cx-",
+  "prod": [
    [
-    53964,
-    "/images/stencil/640w/products/50061/92673/27-10000-01-Trikot-Home-2026-27__44569.1783936226.jpg?c=1\" image-alt=\"Trikot Home 2026/27\" name=\"Trikot Home 2026/27\" url=\"https://shop.werder.de/trikot-home-2026-27.html\" from-price=\"ab\" currency=\"EUR\" default-price=\"69.95\" sales-price=\"69.95\" best-price-label=\"30-Tage-Bestpreis:\" product=\"{&quot;id&quot;:50061,&quot;sku&quot;:&quot;27-10000&quot;,&quot;name&quot;:&quot;Trikot Home 2026\\u002f27&quot;,&quot;url&quo"
+    "https://shop.tsg-hoffenheim.de/de/product/000000000000103686/TSG-Cap%20Hoffenheim",
+    40381,
+    [
+     [
+      49881,
+      "--></tsgh-carousel><!----><!----><!----><!----></tsgh-product-images><!----><!----><!----><!----><tsgh-product-summary ngh=\"31\"><div class=\"price\" aria-label=\"Neuer Artikelpreis\"><div><div class=\"badges\"><span class=\"badge red\">-55%</span><!----><!----></div><!----><div><del class=\"original-price\"> 19,95&nbsp;€ </del><div class=\"discounted-price\"> 9,00&nbsp;€ </div></div><!----><!----><div class=\"tax\">inkl. MwSt</div></div></div><!----><p class=\"article-number\">Artikelnr.: 103686</p><div class=\"summary\"><p>Die <strong>TSG-Cap Hoffenheim</strong"
+     ]
+    ]
    ],
    [
-    58218,
-    "KGS&quot;,&quot;value&quot;:0},&quot;demo&quot;:false,&quot;add_to_wishlist_url&quot;:&quot;https:\\u002f\\u002fshop.werder.de\\u002fwishlist.php?action&#x3D;add&amp;product_id&#x3D;50061&quot;,&quot;price&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value"
-   ],
-   [
-    58425,
-    ";:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;price_range&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;"
-   ],
-   [
-    58744,
-    "ge&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;},&quot;max&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;89,95€&quot;,&quot;value&quot;:89.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;}}},&quot;entityId&quot;:50061,&quot;categories&quot;:{&quot;edges&quot;:[{&quot;node&"
-   ],
-   [
-    63034,
-    "cil/640w/products/50062/92678/27-10020-01-Trikot-Home-AL-2026-27__69682.1783936526.jpg?c=1\" image-alt=\"Trikot Home AL 2026/27\" name=\"Trikot Home AL 2026/27\" url=\"https://shop.werder.de/trikot-home-al-2026-27.html\" from-price=\"ab\" currency=\"EUR\" default-price=\"69.95\" sales-price=\"69.95\" best-price-label=\"30-Tage-Bestpreis:\" product=\"{&quot;id&quot;:50062,&quot;sku&quot;:&quot;27-10020&quot;,&quot;name&quot;:&quot;Trikot Home AL 2026\\u002f27&quot;,&quot;url&"
-   ],
-   [
-    67327,
-    "KGS&quot;,&quot;value&quot;:0},&quot;demo&quot;:false,&quot;add_to_wishlist_url&quot;:&quot;https:\\u002f\\u002fshop.werder.de\\u002fwishlist.php?action&#x3D;add&amp;product_id&#x3D;50062&quot;,&quot;price&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value"
-   ],
-   [
-    67534,
-    ";:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;price_range&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;"
-   ],
-   [
-    67853,
-    "ge&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;69,95€&quot;,&quot;value&quot;:69.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;},&quot;max&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;89,95€&quot;,&quot;value&quot;:89.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;}}},&quot;entityId&quot;:50062,&quot;categories&quot;:{&quot;edges&quot;:[{&quot;node&"
-   ],
-   [
-    72200,
-    "065/92694/27-10010-01-Trikot-Home-langarm-2026-27__95950.1783937415.jpg?c=1\" image-alt=\"Trikot Home langarm 2026/27\" name=\"Trikot Home langarm 2026/27\" url=\"https://shop.werder.de/trikot-home-langarm-2026-27.html\" from-price=\"ab\" currency=\"EUR\" default-price=\"79.95\" sales-price=\"79.95\" best-price-label=\"30-Tage-Bestpreis:\" product=\"{&quot;id&quot;:50065,&quot;sku&quot;:&quot;27-10010&quot;,&quot;name&quot;:&quot;Trikot Home langarm 2026\\u002f27&quot;,&quot"
-   ],
-   [
-    76551,
-    "KGS&quot;,&quot;value&quot;:0},&quot;demo&quot;:false,&quot;add_to_wishlist_url&quot;:&quot;https:\\u002f\\u002fshop.werder.de\\u002fwishlist.php?action&#x3D;add&amp;product_id&#x3D;50065&quot;,&quot;price&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value&quot;:79.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value"
-   ],
-   [
-    76758,
-    ";:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value&quot;:79.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;,&quot;sale_price_with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value&quot;:79.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;price_range&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value&quot;:79.95,&quot;currency&quot;:&quot;"
-   ],
-   [
-    77077,
-    "ge&quot;:{&quot;min&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;79,95€&quot;,&quot;value&quot;:79.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;},&quot;max&quot;:{&quot;with_tax&quot;:{&quot;formatted&quot;:&quot;99,95€&quot;,&quot;value&quot;:99.95,&quot;currency&quot;:&quot;EUR&quot;},&quot;tax_label&quot;:&quot;MwSt.&quot;}}},&quot;entityId&quot;:50065,&quot;categories&quot;:{&quot;edges&quot;:[{&quot;node&"
+    "https://shop.tsg-hoffenheim.de/de/product/000000000000104292/TSG-Cap%20Fanmotiv",
+    40566,
+    [
+     [
+      50052,
+      "--></tsgh-carousel><!----><!----><!----><!----></tsgh-product-images><!----><!----><!----><!----><tsgh-product-summary ngh=\"31\"><div class=\"price\" aria-label=\"Neuer Artikelpreis\"><div><div class=\"badges\"><span class=\"badge red\">-40%</span><!----><!----></div><!----><div><del class=\"original-price\"> 19,95&nbsp;€ </del><div class=\"discounted-price\"> 12,00&nbsp;€ </div></div><!----><!----><div class=\"tax\">inkl. MwSt</div></div></div><!----><p class=\"article-number\">Artikelnr.: 104292</p><div class=\"summary\"><p><strong>Sportlich. Stark. TSG.</stron"
+     ]
+    ]
    ]
   ]
  },
- "https://www.bayer04.de/de-de/shop/product/heimtrikot-nb-erwachsene-26-27/33694725": {
-  "estado": 200,
-  "final": "https://staytuned.bayer04.de/?c=bayer04&e=b04waitingroom261215&ver=v3-lua-3.7.2&kupver=nginx-1030009&cver=120&man=Webshop_de-de&t=https%3A%2F%2Fwww.bayer04.de%2Fde-de%2Fshop%2Fproduct%2Fheimtrikot-nb-erwachsene-26-27%2F33694725",
-  "largo": 1302,
-  "h1": -1,
-  "ld": [],
-  "s": []
- },
- "https://www.feanstoreonline.nl/producten/thusshirt-2627-sr": {
-  "estado": 200,
-  "final": "https://www.feanstoreonline.nl/producten/thusshirt-2627-sr",
-  "largo": 38786,
-  "h1": 22427,
-  "ld": [],
-  "s": []
- },
- "https://www.merchandising-onlineshop.com/sv07elversberg/heimtrikot-26-27-1907-6064.html": {
-  "estado": 200,
-  "final": "https://queue.merchandising-onlineshop.com/?c=tixxmerch&e=merchsvelversbergv1&ver=javascript-5.0.1&cver=11&man=Merch%20SV%2007%20Elversberg&enqueuetoken=eyJ0eXAiOiJRVDEiLCJlbmMiOiJBRVMyNTYiLCJpc3MiOjE3OTgyMjc0MDA2ODksImV4cCI6MTc5ODIyNzQzMDY4OSwidGkiOiJiY2RmYzE5Zi1jNmQyLTQ1ZjYtOTAxMy00YmU0NTUzOTE4NGEiLCJjIjoidGl4eG1lcmNoIiwiZSI6Im1lcmNoc3ZlbHZlcnNiZXJndjEiLCJpcCI6IjUyLjE2NS45NC42OCJ9.Vc2FmsXR3XgytQd-TPSSiQ.gHvB7o2efGAZaGWehkEriLXiUIOF5B28NlPC-qHzsxY&t=https%3A%2F%2Fwww.merchandising-onlineshop.com%2Fsv07elversberg%2Fheimtrikot-26-27-1907-6064.html&kupver=akamai-5.0.6",
-  "largo": 1614,
-  "h1": -1,
-  "ld": [],
-  "s": []
- },
- "https://www.az.nl/webshop/p/wedstrijdshirt-thuis-2627": {
-  "estado": 200,
-  "final": "https://www.az.nl/webshop/p/wedstrijdshirt-thuis-2627",
-  "largo": 79324,
-  "h1": 34162,
-  "ld": [],
-  "s": [
-   [
-    22885,
-    "sonalise\" data-personalise-model=\"az-home-2627\" data-personalise-text-color=\"#ffffff\" data-personalise-panel=\"panel-personalise\" data-personalise-fonts=\"az-home-2627=az-shirt-home-2026\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;80,74&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;4,25&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot"
-   ],
-   [
-    23202,
-    ",&quot;discountAmount&quot;:&quot;4,25&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;8,50&quot;},&quot;AllstarZ&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;8,50&quot;},&quot;Season Card&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&qu"
-   ],
-   [
-    23664,
-    ";:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;8,50&quot;}}\" data-analytics-currency=\"EUR\" data-analytics-items=\"[{&quot;item_id&quot;:&quot;610554&quot;,&quot;item_name&quot;:&quot;Wedstrijdshirt Thuis 26/27&quot;,&quot;discount&quot;:0,&quot;price&quot;:84.99}]\" > <div class=\"container\"> <div class=\"columns\"> <div class=\"column product-detail-intro-column-order\"> <div class=\"sticky-sidebar-wrapper\"> <div class=\"sticky-sidebar-margin\"></div> <div clas"
-   ],
-   [
-    34451,
-    "light\">Wedstrijdshirt Thuis 26/27</h1> </div> <div class=\"product-detail-intro-heading-prices\"> <span class=\"product-prices\"> <span class=\"product-sale-price is-hidden\" aria-label=\"Verkoopprijs\"></span> <span class=\"product-base-price\" aria-label=\"Basisprijs\">84,99</span> </span> </div> </div> <form method=\"POST\" action=\"/umbraco/api/cart/add\" data-panel-success=\"panel-product-added-to-cart\" class=\"js-form-add-to-cart\"> <input type=\"hidden\" name=\"productRe"
-   ],
-   [
-    43933,
-    ">20,00</span> <br/> </p> </div> </div> </div> </div> </div> <div class=\"panel-body-footer\"> <p> <span class=\"product-prices\"> <span class=\"product-sale-price is-hidden\" aria-label=\"Verkoopprijs\"></span> <span class=\"product-base-price\" aria-label=\"Basisprijs\">84,99</span> </span> </p> <button type=\"button\" class=\"button\" data-panel-close> <span>Klaar</span> </button> </div> </div> </section> </div> </div> <div class=\"product-detail-intro-footer\"> <button t"
-   ],
-   [
-    44627,
-    "-title-prices\"> <p class=\"content\">Wedstrijdshirt Thuis 26/27</p> <p class=\"sticky-bar-prices\"> <span class=\"product-prices\"> <span class=\"product-sale-price is-hidden\" aria-label=\"Verkoopprijs\"></span> <span class=\"product-base-price\" aria-label=\"Basisprijs\">84,99</span> </span> </p> </div> <div class=\"buttons\"> <button type=\"submit\" class=\"button is-fullwidth\"> <span aria-hidden=\"true\" class=\"icon icon-cart\"></span> <span>Voeg toe aan winkelmand</span> <"
-   ],
-   [
-    45552,
-    "y-heading-close\" data-panel-close=\"\" type=\"button\"><span class=\"is-sr-only\">Close panel</span></button></div><div class=\"panel-body-content\"><div class=\"product-card js-product-prices \" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;80,74&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;4,25&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot"
-   ],
-   [
-    45869,
-    ",&quot;discountAmount&quot;:&quot;4,25&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;8,50&quot;},&quot;AllstarZ&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;8,50&quot;},&quot;Season Card&quot;:{&quot;discountPrice&quot;:&quot;76,49&quot;,&quot;discountPercentage&qu"
-   ],
-   [
-    46578,
-    "wedstrijdshirt-thuis-2627\"> Wedstrijdshirt Thuis 26/27 </a> </h3> <p class=\"product-card-meta\"> <span class=\"product-prices\"> <span class=\"product-sale-price is-hidden\" aria-label=\"Verkoopprijs\"></span> <span class=\"product-base-price\" aria-label=\"Basisprijs\">84,99</span> </span> <span class=\"label-tag is-hidden\" data-discount=\"\" data-discount-id=\"Club Card\"><span>Clubkaart -5%</span></span><span class=\"label-tag is-hidden\" data-discount=\"\" data-discount-i"
-   ],
-   [
-    59301,
-    "s-currency=\"EUR\" data-analytics-item_list_name=\"Andere fans bekeken ook\" data-analytics-items=\"[{&quot;item_id&quot;:&quot;610600&quot;,&quot;item_name&quot;:&quot;Warming Up Shirt Thuis 26/27&quot;,&quot;discount&quot;:0,&quot;index&quot;:1,&quot;price&quot;:49.99}]\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;47,49&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;2,50&quot;},&quot;Waaghalz"
-   ],
-   [
-    59543,
-    "&quot;price&quot;:49.99}]\" data-prices-info=\"{&quot;Club Card&quot;:{&quot;discountPrice&quot;:&quot;47,49&quot;,&quot;discountPercentage&quot;:&quot;5%&quot;,&quot;discountAmount&quot;:&quot;2,50&quot;},&quot;Waaghalzen&quot;:{&quot;discountPrice&quot;:&quot;44,99&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;5,00&quot;},&quot;AllstarZ&quot;:{&quot;discountPrice&quot;:&quot;44,99&quot;,&quot;discountPercentage&quot;"
-   ],
-   [
-    59862,
-    "&quot;discountAmount&quot;:&quot;5,00&quot;},&quot;AllstarZ&quot;:{&quot;discountPrice&quot;:&quot;44,99&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;5,00&quot;},&quot;Season Card&quot;:{&quot;discountPrice&quot;:&quot;44,99&quot;,&quot;discountPercentage&quot;:&quot;10%&quot;,&quot;discountAmount&quot;:&quot;5,00&quot;}}\"> <div class=\"product-card-container\"> <div class=\"product-card-body\"> <div class=\"product-card"
-   ]
-  ]
- },
- "https://loja.vitoriasc.pt/produtos/camisola-principal-26-27/": {
-  "estado": 200,
-  "final": "https://loja.vitoriasc.pt/customizador/?equipamento=eq_qbmqse8u0e&produto=34182",
-  "largo": 363932,
-  "h1": 48279,
-  "ld": [
-   "{\"@context\":\"https:\\/\\/schema.org\\/\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"name\":\"In\\u00edcio\",\"@id\":\"https:\\/\\/loja.vitoriasc.pt\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"name\":\"Customizador\",\"@id\":\"https:\\/\\/loja.vitoriasc.pt\\/customizador\\/\"}}]}"
+ "https://arsenaldirect.arsenal.com/": {
+  "venta": [
+   "https://arsenaldirect.arsenal.com/Offers/Sale/c/sale",
+   "https://arsenaldirect.arsenal.com/c/sale"
   ],
-  "s": []
- },
- "https://shop.tsg-hoffenheim.de/de/product/000000000000104590/TSG-Heimtrikot%2026-27": {
-  "estado": 200,
-  "final": "https://shop.tsg-hoffenheim.de/de/product/000000000000104590/TSG-Heimtrikot%2026-27",
-  "largo": 292330,
-  "h1": 41022,
-  "ld": [],
-  "s": [
-   [
-    57049,
-    "n><!----><!----></div><!----><!----></tsgh-carousel><!----><!----><!----><!----></tsgh-product-images><!----><!----><!----><!----><tsgh-product-summary ngh=\"31\"><div class=\"price\" aria-label=\"Neuer Artikelpreis\"><div><!----><!----><span class=\"regular-price\"> 89,95 € </span><!----><div class=\"tax\">inkl. MwSt</div></div></div><!----><p class=\"article-number\">Artikelnr.: 104590001</p><div class=\"summary\"><p>Das <strong>neue Heimtrikot der TSG Hoffenheim</str"
-   ],
-   [
-    193235,
-    "raGZUV0ZqY205dVgwZHliMlZ6YzJWdWRHRmlaV3hzWlY5RmNuZGhZMmh6Wlc0fDFkODI5NmU2Mjk3MDMwNzBkOWYzMzcwMDIxM2Y3NDUxOTVhZTI1MDk1YjgyMTJjY2UzNmI4ZmRkM2Y1NzQ4NmM\"}}]},\"multidimensional\":true,\"name\":\"TSG-Heimtrikot 26\\u002F27\",\"price\":{\"currencyIso\":\"EUR\",\"formattedValue\":\"89,95 €\",\"priceType\":\"BUY\",\"value\":89.95},\"priceRange\":{\"maxPrice\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"minPrice\":{\"currencyIso\":\"EUR\",\"value\":89.95}},\"purchasable\":false,\"stock\":{\"isValueRounded\":fal"
-   ],
-   [
-    195123,
-    "F000000000000104590\",\"variantMatrix\":[{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590001\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":42},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    195648,
-    "Category\":{\"name\":\"S\",\"sequence\":12}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590002\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":94},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    196173,
-    "Category\":{\"name\":\"M\",\"sequence\":13}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590003\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":64},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    196698,
-    "Category\":{\"name\":\"L\",\"sequence\":14}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590004\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":182},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F000000000"
-   ],
-   [
-    197225,
-    "ategory\":{\"name\":\"XL\",\"sequence\":15}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590005\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":90},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    197752,
-    "tegory\":{\"name\":\"XXL\",\"sequence\":16}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590006\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":44},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    198279,
-    "tegory\":{\"name\":\"3XL\",\"sequence\":17}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590007\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":22},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    198806,
-    "tegory\":{\"name\":\"4XL\",\"sequence\":18}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590008\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":5},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F00000000010"
-   ],
-   [
-    199332,
-    "tegory\":{\"name\":\"5XL\",\"sequence\":19}},{\"elements\":[],\"isLeaf\":true,\"parentVariantCategory\":{\"hasImage\":false,\"name\":\"Größe\",\"priority\":0},\"variantOption\":{\"buyable\":true,\"code\":\"000000000104590009\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":10},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ],
-   [
-    199785,
-    "000000104590009\",\"variantOptionQualifiers\":[{\"image\":{}}]},\"variantValueCategory\":{\"name\":\"6XL\",\"sequence\":198}}],\"variantOptions\":[{\"aiConfigurations\":[],\"buyable\":true,\"code\":\"000000000104590001\",\"detailEnabled\":true,\"priceData\":{\"currencyIso\":\"EUR\",\"value\":89.95},\"purchasable\":true,\"stock\":{\"isValueRounded\":false,\"stockLevel\":42},\"url\":\"\\u002Falle-Produkte\\u002FMacron\\u002FTRIKOTKOLLEKTION\\u002FHEIMTRIKOT\\u002FTSG-Heimtrikot-26-27\\u002Fp\\u002F0000000001"
-   ]
-  ]
+  "n": 147,
+  "lista": "https://arsenaldirect.arsenal.com/Offers/Sale/c/sale",
+  "tarjeta": "uct impressions and also tracks a standard // pageview for the tag configuration. // Product impressions are sent by pushing an impressions object // containing one or more impressionFieldObjects. dataLayer.push({ 'ecommerce': { 'currencyCode': 'USD', // Local currency is optional. 'impressions': [ { 'name': \"Arsenal adidas 26/27 Anthem Jacket\", // Name or ID is required. 'id': 'MKV6745', 'base_sku': 'MKV6745', 'brand': 'Adidas', 'category': 'warm-up', 'variant': '', 'price': 66.0, 'gbp_price': 60.00, 'list': 'Search Results', 'position': 1 } , { 'name': \"Arsenal adidas 26/27 Spzl Shirt\", // Name or ID is required. 'id': 'MKV4430', 'base_sku': 'MKV4430', 'brand': 'Adidas', 'category': 'xmas-t-shirts', 'variant': '', 'price': 80.5, 'gbp_price': 63.00, 'list': 'Search Results', 'position': 2 } , { 'name': \"Arsenal adidas 25/26 Home Shirt\", // Name or ID is required. 'id': 'MJI9517', 'base_sku'",
+  "prod": []
  }
 }
