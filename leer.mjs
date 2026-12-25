@@ -32,7 +32,7 @@ function* nodos(x) {
   if (Array.isArray(x)) for (const y of x) yield* nodos(y);
   else if (x && typeof x === 'object') { yield x; for (const y of Object.values(x)) yield* nodos(y); }
 }
-const esTipo = (x, t) => [x['@type']].flat().some(v => String(v).replace(/^.*\//, '') === t);
+const esTipo = (x, t) => [x['@type']].flat().some(v => String(v).replace(/^.*\//, '').toLowerCase() === t.toLowerCase());
 
 function deJsonLd(html) {
   for (const [, texto] of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
@@ -82,23 +82,60 @@ function deCampos(html) {
   return { ahora: campo('nowprice_value'), antes: campo('wasprice_value') };
 }
 
+// Tiendas con un formato propio. Cada lector devuelve {} si la página no es la suya.
+function deTiendaPropia(html, zona) {
+  let m;
+  // Arsenal
+  if ((m = html.match(/"price":\s*\{\s*"value":\s*"([\d.]+)",[^{}]*"wasPrice":\s*"([^"]*)"[^{}]*"currencyIso":\s*"(\w+)"/)))
+    return { ahora: numero(Number(m[1])), antes: numero(m[2]), moneda: m[3] };
+  // Werder Bremen: la tarjeta cuyo nombre es el del título
+  const titulo = zona.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1].replace(/<[^>]*>/g, '').trim();
+  for (const [tag] of html.matchAll(/<[\w-]+\b[^>]*\bsales-price=[^>]*>/g)) {
+    const a = atributos(tag);
+    if (titulo && a.name?.trim() === titulo) return { ahora: numero(a['sales-price']), antes: numero(a['default-price']), moneda: a.currency };
+  }
+  // Stuttgart: «Dein Preis» y «Regulärer Preis»; el de socios no cuenta
+  if ((m = zona.match(/Dein Preis\s*:[^\d]*([\d.,]+)\s*€[\s\S]{0,250}?Regulärer Preis\s*:[^\d]*([\d.,]+)\s*€/)))
+    return { ahora: numero(m[1]), antes: numero(m[2]), moneda: 'EUR' };
+  // AZ
+  if ((m = zona.match(/class="product-sale-price[^>]*>([^<]*)<\/span>\s*<span class="product-base-price[^>]*>([^<]*)</))) {
+    const rebajado = numero(m[1]), normal = numero(m[2]);
+    return { ahora: rebajado ?? normal, antes: rebajado ? normal : null, moneda: 'EUR' };
+  }
+  // Heerenveen
+  if ((m = html.match(/item_name:\s*"[^"]*",\s*currency:\s*"(\w+)",\s*price:\s*([\d.]+)/)))
+    return { ahora: numero(Math.round(m[2] * 100) / 100), moneda: m[1] };
+  return {};
+}
+
+// Último recurso: el primer precio que se ve debajo del título.
+function deLoVisible(zona) {
+  const [a, b] = importesDe(zona).filter(x => x.v >= 10);
+  if (!a) return {};
+  const simbolo = zona.slice(a.i, a.i + 60).match(/€|£|EUR|GBP/)?.[0];
+  const moneda = { '€': 'EUR', '£': 'GBP' }[simbolo] ?? simbolo ?? null;
+  return b && b.v < a.v && b.i - a.i < 700 && vaTachado(zona, a.i) ? { ahora: b.v, antes: a.v, moneda } : { ahora: a.v, moneda };
+}
+
 // La zona de la ficha: desde el título del producto, sin llegar a los productos relacionados.
 function ficha(html) {
-  const limpio = html.replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>/gi, '').replace(/\s+/g, ' ');
+  const limpio = html.replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, '').replace(/&#32;|&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
   const i = limpio.search(/<h1\b/i);
   return i < 0 ? '' : limpio.slice(i, i + 15000);
 }
 
 const IMPORTE = /(?:€|£|\$|&euro;|&pound;)\s*(?:<[^>]*>\s*)*(\d[\d.,]*)|(\d[\d.,]*)\s*(?:&nbsp;|\s|<[^>]*>)*(?:€|£|\$|&euro;|&pound;|EUR\b|GBP\b)/g;
+const importesDe = zona => [...zona.matchAll(IMPORTE)].map(m => ({ i: m.index, v: numero(m[1] ?? m[2]) }));
 const TACHADO = /^<(?:del|s|strike)\b|\b(?:line-through|strike\w*|crossed\w*|old-?price|price-?old|was-?price|price-?was|regular-price|original-?price|price-?original|isDiscounted)\b|_isDiscounted|Originele prijs/i;
+
+const vaTachado = (zona, i) => (zona.slice(Math.max(0, i - 300), i + 1).match(/<[^/][^>]*>?/g)?.slice(-3) ?? []).some(e => TACHADO.test(e));
 
 // Precio tachado que aparece pegado al precio actual.
 function tachadoJunto(zona, ahora) {
-  const importes = [...zona.matchAll(IMPORTE)].map(m => ({ i: m.index, v: numero(m[1] ?? m[2]) }));
+  const importes = importesDe(zona);
   for (const a of importes) {
     if (!a.v || a.v <= ahora) continue;
-    const etiquetas = zona.slice(Math.max(0, a.i - 300), a.i + 1).match(/<[^/][^>]*>?/g)?.slice(-3) ?? [];
-    if (!etiquetas.some(e => TACHADO.test(e))) continue;
+    if (!vaTachado(zona, a.i)) continue;
     if (importes.some(b => Math.abs(b.v - ahora) < 0.011 && Math.abs(b.i - a.i) < 700)) return a.v;
   }
   return null;
@@ -118,10 +155,11 @@ export function pagina(html) {
   const campos = deCampos(html);
   if (campos.ahora) return oferta(campos.ahora, campos.antes, deMetas(html).moneda ?? deJsonLd(html).moneda ?? null);
   const ld = deJsonLd(html), meta = deMetas(html), tallas = deTallas(html);
-  const ahora = ld.ahora ?? meta.ahora ?? tallas.ahora, moneda = ld.moneda ?? meta.moneda ?? null;
-  if (!ahora) return null;
+  const zona = ficha(html), propia = deTiendaPropia(html, zona);
+  if (propia.antes) return oferta(propia.ahora, propia.antes, propia.moneda);
+  const ahora = ld.ahora ?? meta.ahora ?? tallas.ahora ?? propia.ahora, moneda = ld.moneda ?? meta.moneda ?? propia.moneda ?? null;
+  if (!ahora) { const v = deLoVisible(zona); return oferta(v.ahora, v.antes, v.moneda); }
   const igual = (a, b) => a && b && Math.abs(a - b) < 0.011;
-  const zona = ficha(html);
   // El precio actual tiene que coincidir: así no se cuela la rebaja de otro producto.
   const antes = ld.antes
     ?? (igual(meta.ahora, ahora) ? meta.antes : null)
