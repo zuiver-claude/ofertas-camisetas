@@ -95,7 +95,7 @@ function deTiendaPropia(html, zona) {
     if (titulo && a.name?.trim() === titulo) return { ahora: numero(a['sales-price']), antes: numero(a['default-price']), moneda: a.currency };
   }
   // Stuttgart: «Dein Preis» y «Regulärer Preis»; el de socios no cuenta
-  if ((m = zona.match(/Dein Preis\s*:[^\d]*([\d.,]+)\s*€[\s\S]{0,250}?Regulärer Preis\s*:[^\d]*([\d.,]+)\s*€/)))
+  if ((m = zona.replace(/<[^>]*>/g, ' ').match(/Dein Preis\s*:\s*([\d.,]+)\s*€\s*Regulärer Preis\s*:\s*([\d.,]+)\s*€/)))
     return { ahora: numero(m[1]), antes: numero(m[2]), moneda: 'EUR' };
   // AZ
   if ((m = zona.match(/class="product-sale-price[^>]*>([^<]*)<\/span>\s*<span class="product-base-price[^>]*>([^<]*)</))) {
