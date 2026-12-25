@@ -163,19 +163,16 @@
   "moneda": null
  },
  "https://www.tiendamalagacf.com/es/equipaciones-malaga-cf/701-2131-camiseta-oficial-1-equipacion-malaga-cf-202627.html": {
-  "ok": true,
-  "ahora": 79.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://www.tiendamalagacf.com/es/equipaciones-malaga-cf/716-2172-camiseta-oficial-2-equipacion-malaga-cf-202627.html": {
-  "ok": true,
-  "ahora": 79.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://www.tiendamalagacf.com/es/equipaciones-malaga-cf/740-2274-camiseta-oficial-3-equipacion-malaga-cf-202627.html": {
-  "ok": true,
-  "ahora": 79.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://tienda.osasuna.es/osa-m26-27-home-shirt-ss-sr-ns-ns-40012617": {
   "ok": true,
@@ -390,15 +387,15 @@
  },
  "https://tienda.cordobacf.com/es/equipaciones-oficiales/738-2844-camiseta-primera-equipacion-2627.html": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://tienda.cordobacf.com/es/equipaciones-oficiales/741-2873-camiseta-segunda-equipacion-2627.html": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://tienda.cordobacf.com/es/equipaciones-oficiales/744-2902-camiseta-tercera-equipacion-2627.html": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://store.sdeibar.com/products/sde-26-27-home-jersey": {
   "ok": true,
@@ -1562,19 +1559,16 @@
   "moneda": "EUR"
  },
  "https://store.beneventocalcio.club/maglia-home-2026-27/": {
-  "ok": true,
-  "ahora": 80,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://store.beneventocalcio.club/maglia-away-2026-27/": {
-  "ok": true,
-  "ahora": 80,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://store.beneventocalcio.club/maglia-third-2026-27/": {
-  "ok": true,
-  "ahora": 80,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://www.carrareseofficialstore.it/prodotto/maglia-gara-home-2026-27/": {
   "ok": true,
@@ -1956,12 +1950,12 @@
  },
  "https://boutique.ogcnice.com/fr/maillot-ogc-nice-domicile-2026-2027-ogce26-mah-dom.html": {
   "ok": true,
-  "ahora": 84996001,
+  "ahora": 85,
   "moneda": "EUR"
  },
  "https://boutique.ogcnice.com/fr/maillot-ogc-nice-exterieur-2026-2027-ogce26-mah-ext.html": {
   "ok": true,
-  "ahora": 84996001,
+  "ahora": 85,
   "moneda": "EUR"
  },
  "https://boutique.ogcnice.com/fr/maillot-ogc-nice-third-2026-2027-ogce26-mah-3rd.html": {
@@ -1997,12 +1991,12 @@
  },
  "https://boutique.toulousefc.com/fr/maillot-domicile-toulouse-fc-26-27-tfce26-mah-dom.html": {
   "ok": true,
-  "ahora": 89004001,
+  "ahora": 89,
   "moneda": "EUR"
  },
  "https://boutique.toulousefc.com/fr/maillot-exterieur-toulouse-fc-26-27-tfce26-mah-ext.html": {
   "ok": true,
-  "ahora": 89004001,
+  "ahora": 89,
   "moneda": "EUR"
  },
  "https://store.estac.fr/produit/maillot-domicile-2026-2027/": {
@@ -2160,18 +2154,17 @@
   "moneda": "EUR"
  },
  "https://shop.tsg-hoffenheim.de/de/product/000000000000104590/TSG-Heimtrikot%2026-27": {
-  "ok": true,
-  "ahora": 89.95,
-  "moneda": "EUR"
- },
- "https://shop.tsg-hoffenheim.de/de/product/000000000000104592/TSG-Ausw%C3%A4rtstrikot%2026-27": {
-  "ok": true,
-  "ahora": 89.95,
-  "moneda": "EUR"
- },
- "https://shop.tsg-hoffenheim.de/de/product/000000000000104594/TSG-Ausweichtrikot%2026-27": {
   "ok": false,
   "motivo": "no encuentro el precio"
+ },
+ "https://shop.tsg-hoffenheim.de/de/product/000000000000104592/TSG-Ausw%C3%A4rtstrikot%2026-27": {
+  "ok": false,
+  "motivo": "no encuentro el precio"
+ },
+ "https://shop.tsg-hoffenheim.de/de/product/000000000000104594/TSG-Ausweichtrikot%2026-27": {
+  "ok": true,
+  "ahora": 89.95,
+  "moneda": "EUR"
  },
  "https://shop.mainz05.de/Heimtrikot-26-27-Herren/1000930.200.04XL": {
   "ok": true,
@@ -2279,19 +2272,16 @@
   "moneda": "EUR"
  },
  "https://fcarouca.eu/produto/camisola-oficial-fc-arouca-2026-27/": {
-  "ok": true,
-  "ahora": 60,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://fcarouca.eu/produto/camisola-alternativa-fc-arouca-2026-27/": {
-  "ok": true,
-  "ahora": 60,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://fcarouca.eu/produto/camisola-terceiro-equipamento-fc-arouca-2026-27/": {
-  "ok": true,
-  "ahora": 75,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://www.slbenfica.pt/pt-pt/loja/equipamentos/principal/adulto/camisola-principal-do-sl-benfica-20262027": {
   "ok": true,
@@ -2324,49 +2314,40 @@
   "moneda": null
  },
  "https://casapiaac.pt/loja/index.php?route=product/product&product_id=363118702": {
-  "ok": true,
-  "ahora": 59.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://casapiaac.pt/loja/index.php?route=product/product&product_id=363121561": {
-  "ok": true,
-  "ahora": 59.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://casapiaac.pt/loja/index.php?route=product/product&product_id=385800460": {
-  "ok": true,
-  "ahora": 59.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estorilpraia.pt/store/index.php?route=product/product&product_id=356569309": {
-  "ok": true,
-  "ahora": 79.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estorilpraia.pt/store/index.php?route=product/product&product_id=356569997": {
-  "ok": true,
-  "ahora": 79.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estorilpraia.pt/store/index.php?route=product/product&product_id=356570285": {
-  "ok": true,
-  "ahora": 79.9,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estrelamadora.pt/produto/camisola-principal-26-27/": {
-  "ok": true,
-  "ahora": 74.99,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estrelamadora.pt/produto/camisola-alternativa-26-27/": {
-  "ok": true,
-  "ahora": 74.99,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://estrelamadora.pt/produto/terceira-camisola-26-27/": {
-  "ok": true,
-  "ahora": 74.99,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://loja.fcfamalicao.pt/products/camisola-principal-26-27": {
   "ok": true,
@@ -2379,24 +2360,20 @@
   "moneda": null
  },
  "https://loja.gilvicentefc.pt/produto/camisola-principal-26-27/": {
-  "ok": true,
-  "ahora": 60,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://loja.gilvicentefc.pt/produto/camisola-suplente-26-27/": {
-  "ok": true,
-  "ahora": 60,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://moreirensefc.pt/product/camisola-principal-26-27/": {
-  "ok": true,
-  "ahora": 55,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://moreirensefc.pt/product/camisola-alternativa-26-27/": {
-  "ok": true,
-  "ahora": 55,
-  "moneda": null
+  "ok": false,
+  "motivo": "no encuentro el precio"
  },
  "https://www.cdnacional.pt/loja/camisola-kappa-principal-listada-2026-2027/": {
   "ok": true,
@@ -2564,19 +2541,16 @@
   "agotada": true
  },
  "https://shop.ga-eagles.nl/product/thuisshirt-2026-2027-senior/": {
-  "ok": true,
-  "ahora": 74.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "ETIMEDOUT"
  },
  "https://shop.ga-eagles.nl/product/uitshirt-2026-2027-senior/": {
-  "ok": true,
-  "ahora": 74.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "ETIMEDOUT"
  },
  "https://shop.ga-eagles.nl/product/derde-shirt-26-27/": {
-  "ok": true,
-  "ahora": 74.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "ETIMEDOUT"
  },
  "https://webshop.fcgroningen.nl/producten/cadeautips/e50-tot-e75/fc-groningen-thuisshirt-robey-26-27/": {
   "ok": true,
