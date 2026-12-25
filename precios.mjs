@@ -71,8 +71,8 @@ async function trabajador() {
   }
 }
 await Promise.all(Array.from({ length: A_LA_VEZ }, trabajador));
-// Segunda oportunidad para los fallos de conexión, que suelen ser pasajeros. Los bloqueos (403) no se repiten.
-tiendas = porTienda(enlaces.filter(u => /TIMEOUT|TIMEDOUT|SOCKET|ECONN|aborted|HTTP 5/i.test(informe[u].motivo ?? '')));
+// Segunda oportunidad para los fallos de conexión y las páginas a medio cargar, que suelen ser pasajeros. Los bloqueos (403) no se repiten.
+tiendas = porTienda(enlaces.filter(u => /TIMEOUT|TIMEDOUT|SOCKET|ECONN|aborted|HTTP 5|no encuentro/i.test(informe[u].motivo ?? '')));
 if (tiendas.length) { await espera(PAUSA * 10); await Promise.all(Array.from({ length: A_LA_VEZ }, trabajador)); }
 
 const orden = o => Object.fromEntries(enlaces.filter(u => o[u]).map(u => [u, o[u]]));
