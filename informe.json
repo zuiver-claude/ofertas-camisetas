@@ -578,16 +578,19 @@
   "moneda": null
  },
  "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Home/Arsenal-adidas-26-27-Home-Shirt/p/MJZ3168": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "USD"
  },
  "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Away/Arsenal-adidas-26-27-Away-Shirt/p/MJZ3160": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "USD"
  },
  "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Third/Arsenal-adidas-26-27-Third-Shirt/p/MKQ6512": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "USD"
  },
  "https://superstore.afcb.co.uk/products/mens-home-shirt-26-27-red-black": {
   "ok": true,
@@ -1378,14 +1381,12 @@
   "moneda": "EUR"
  },
  "https://www.laziostylestore.com/it/lazio-maglia-gara-home-2026-27": {
-  "ok": true,
-  "ahora": 100,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "HTTP 403"
  },
  "https://www.laziostylestore.com/it/lazio-maglia-gara-away-2026-27": {
-  "ok": true,
-  "ahora": 100,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "HTTP 403"
  },
  "https://www.usleccestore.it/products/maglia-home-u-s-lecce-2026-2027": {
   "ok": true,
@@ -1610,16 +1611,19 @@
   "moneda": null
  },
  "https://www.empolifc.it/prd/MGH-26-27/maglia-gara-home-empoli-fc-202627-kombat-maglia-gara-home-empoli-fc-202627-kombat": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 85,
+  "moneda": "EUR"
  },
  "https://www.empolifc.it/prd/MGE-26-27/maglia-gara-away-empoli-fc-202627-kombat": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 85,
+  "moneda": "EUR"
  },
  "https://www.empolifc.it/prd/MGT-26-27/maglia-gara-third-empoli-fc-202627-kombat-maglia-gara-third-empoli-fc-202627-kombat": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 85,
+  "moneda": "EUR"
  },
  "https://store.hellasverona.it/products/maglia-gara-home-2026-27": {
   "ok": true,
@@ -1860,16 +1864,19 @@
   "moneda": null
  },
  "https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "EUR"
  },
  "https://boutique.rclens.fr/p/tenues-de-match/exterieur/maillot-replica-exterieur-adulte-homme-2026-2027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "EUR"
  },
  "https://boutique.rclens.fr/p/tenues-de-match/third/maillot-replica-third-adulte-homme-2026-2027": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 100,
+  "moneda": "EUR"
  },
  "https://www.boutique-losc.fr/products/maillot-domicile-26-27": {
   "ok": true,
@@ -2006,19 +2013,16 @@
   "moneda": "EUR"
  },
  "https://shop.fcaugsburg.de/FCA-Heimtrikot-2627/products/2058": {
-  "ok": true,
-  "ahora": 89.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.fcaugsburg.de/FCA-Ausw%C3%A4rtstrikot-2627/products/2087": {
-  "ok": true,
-  "ahora": 89.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.fcaugsburg.de/FCA-Ausweichtrikot-2627/products/1859": {
-  "ok": true,
-  "ahora": 89.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://www.bayer04.de/de-de/shop/product/heimtrikot-nb-erwachsene-26-27/33694725": {
   "ok": false,
@@ -2121,31 +2125,27 @@
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Heim-2627-rot/products/6974": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-Ausw%C3%A4rts-2627-wei%C3%9F/products/6987": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.scfreiburg.com/SC-Freiburg-Trikot-3rd-2627-schwarz/products/6994": {
-  "ok": true,
-  "ahora": 84.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.hsv.de/adidas-Heimtrikot-2627/products/14284": {
-  "ok": true,
-  "ahora": 99.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.hsv.de/adidas-Ausw%C3%A4rtstrikot-2627/products/14350": {
-  "ok": true,
-  "ahora": 99.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.hsv.de/adidas-Ausweichtrikot-2627/products/14436": {
-  "ok": true,
-  "ahora": 99.95,
-  "moneda": "EUR"
+  "ok": false,
+  "motivo": "UND_ERR_CONNECT_TIMEOUT"
  },
  "https://shop.tsg-hoffenheim.de/de/product/000000000000104590/TSG-Heimtrikot%2026-27": {
   "ok": false,
@@ -2217,16 +2217,19 @@
   "moneda": "EUR"
  },
  "https://shop.vfb.de/de/produkte/vfb-heimtrikot-26-27-262700": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 21,
+  "moneda": "EUR"
  },
  "https://shop.vfb.de/de/produkte/262703-vfb-auswaertstrikot-rot-26-27-262703": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 21,
+  "moneda": "EUR"
  },
  "https://shop.vfb.de/de/produkte/vfb-auswaertstrikot-gold-26-27-262706": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 21,
+  "moneda": "EUR"
  },
  "https://fanartikel.union-zeughaus.de/products/adidas-union-heimtrikot-26-27": {
   "ok": true,
@@ -2247,16 +2250,19 @@
   "agotada": true
  },
  "https://shop.werder.de/trikots/trikot-home-2026-27.html/": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 69.95,
+  "moneda": "EUR"
  },
  "https://shop.werder.de/trikots/trikot-away-2026-27.html/": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 69.95,
+  "moneda": "EUR"
  },
  "https://shop.werder.de/trikots/trikot-third-2026-27.html/": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 69.95,
+  "moneda": "EUR"
  },
  "https://fcarouca.eu/produto/camisola-oficial-fc-arouca-2026-27/": {
   "ok": true,
@@ -2482,15 +2488,15 @@
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-thuis-2627": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "HTTP 403"
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-uit-2627": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "HTTP 403"
  },
  "https://www.az.nl/webshop/p/wedstrijdshirt-3e-2627": {
   "ok": false,
-  "motivo": "no encuentro el precio"
+  "motivo": "HTTP 403"
  },
  "https://www.voetbalshop.nl/adidas-sc-cambuur-thuisshirt-2026-2027.html": {
   "ok": false,
@@ -2571,12 +2577,14 @@
   "moneda": "EUR"
  },
  "https://www.feanstoreonline.nl/producten/thusshirt-2627-sr": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 79.99,
+  "moneda": "EUR"
  },
  "https://www.feanstoreonline.nl/producten/uitshirt-2627-sr": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 79.99,
+  "moneda": "EUR"
  },
  "https://necfanshop.nl/products/n-e-c-wedstrijdshirt-thuis-26-27": {
   "ok": true,
