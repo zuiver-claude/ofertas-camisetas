@@ -63,32 +63,62 @@ function deMetas(html) {
   };
 }
 
-// Pares «antes / ahora» visibles en la página, según el programa de la tienda.
-function* pares(html) {
-  const texto = s => numero(s.replace(/<[^>]*>/g, ' ').match(/\d[\d.,\s]*/)?.[0].replace(/\s/g, ''));
-  // WooCommerce
-  for (const m of html.matchAll(/<del\b[^>]*>([\s\S]{1,600}?)<\/del>[\s\S]{0,400}?<ins\b[^>]*>([\s\S]{1,600}?)<\/ins>/gi)) yield [texto(m[1]), texto(m[2])];
-  // Magento
-  const magento = [...html.matchAll(/<[^>]*data-price-type=["'](oldPrice|finalPrice)["'][^>]*>/gi)].map(m => [m[1], numero(Number(atributos(m[0])['data-price-amount']))]);
-  for (let i = 0; i + 1 < magento.length; i++) {
-    const [a, b] = [magento[i], magento[i + 1]];
-    if (a[0] !== b[0]) yield a[0] === 'oldPrice' ? [a[1], b[1]] : [b[1], a[1]];
+const entidades = s => s.replace(/&quot;|&#0?34;/g, '"').replace(/&amp;/g, '&');
+
+// WooCommerce con tallas: cada talla lleva su precio normal y el rebajado.
+function deTallas(html) {
+  const m = html.match(/data-product_variations=(?:"([^"]+)"|'([^']+)')/);
+  if (!m) return {};
+  try {
+    const tallas = JSON.parse(entidades(m[1] ?? m[2])).filter(v => v.display_price);
+    const t = tallas.find(v => v.is_in_stock) ?? tallas[0];
+    return t ? { ahora: numero(Number(t.display_price)), antes: numero(Number(t.display_regular_price)) } : {};
+  } catch { return {}; }
+}
+
+// La zona de la ficha: desde el título del producto, sin llegar a los productos relacionados.
+function ficha(html) {
+  const limpio = html.replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>/gi, '').replace(/\s+/g, ' ');
+  const i = limpio.search(/<h1\b/i);
+  return i < 0 ? '' : limpio.slice(i, i + 15000);
+}
+
+const IMPORTE = /(?:€|£|\$|&euro;|&pound;)\s*(?:<[^>]*>\s*)*(\d[\d.,]*)|(\d[\d.,]*)\s*(?:&nbsp;|\s|<[^>]*>)*(?:€|£|\$|&euro;|&pound;|EUR\b|GBP\b)/g;
+const TACHADO = /^<(?:del|s|strike)\b|\b(?:line-through|strike\w*|crossed\w*|old-?price|price-?old|was-?price|price-?was|regular-price|original-?price|price-?original|isDiscounted)\b|_isDiscounted|Originele prijs/i;
+
+// Precio tachado que aparece pegado al precio actual.
+function tachadoJunto(zona, ahora) {
+  const importes = [...zona.matchAll(IMPORTE)].map(m => ({ i: m.index, v: numero(m[1] ?? m[2]) }));
+  for (const a of importes) {
+    if (!a.v || a.v <= ahora) continue;
+    const etiquetas = zona.slice(Math.max(0, a.i - 300), a.i + 1).match(/<[^/][^>]*>?/g)?.slice(-3) ?? [];
+    if (!etiquetas.some(e => TACHADO.test(e))) continue;
+    if (importes.some(b => Math.abs(b.v - ahora) < 0.011 && Math.abs(b.i - a.i) < 700)) return a.v;
   }
-  // PrestaShop
-  for (const m of html.matchAll(/class=["'][^"']*\bregular-price\b[^"']*["'][^>]*>([^<]+)</gi)) yield [texto(m[1]), null];
+  return null;
+}
+
+// Magento apunta el precio anterior y el final en atributos.
+function deMagento(zona, ahora) {
+  const p = [...zona.matchAll(/<[^>]*data-price-type=["'](oldPrice|finalPrice)["'][^>]*>/gi)].map(m => [m[1], numero(Number(atributos(m[0])['data-price-amount']))]);
+  for (let i = 0; i + 1 < p.length; i++) {
+    const viejo = p[i][0] === 'oldPrice' ? p[i][1] : p[i + 1][1], final = p[i][0] === 'oldPrice' ? p[i + 1][1] : p[i][1];
+    if (p[i][0] !== p[i + 1][0] && Math.abs(final - ahora) < 0.011 && viejo > ahora) return viejo;
+  }
+  return null;
 }
 
 export function pagina(html) {
-  const ld = deJsonLd(html), meta = deMetas(html);
-  const ahora = ld.ahora ?? meta.ahora, moneda = ld.moneda ?? meta.moneda ?? null;
+  const ld = deJsonLd(html), meta = deMetas(html), tallas = deTallas(html);
+  const ahora = ld.ahora ?? meta.ahora ?? tallas.ahora, moneda = ld.moneda ?? meta.moneda ?? null;
   if (!ahora) return null;
   const igual = (a, b) => a && b && Math.abs(a - b) < 0.011;
-  let antes = ld.antes ?? (igual(meta.ahora, ahora) ? meta.antes : null);
-  // El precio actual tiene que coincidir: así no se cuela la rebaja de otro producto de la página.
-  if (!antes) for (const [a, b] of pares(html)) if (a > ahora && igual(b, ahora)) { antes = a; break; }
-  if (!antes) {
-    const bloque = html.match(/class=["'][^"']*\bproduct-prices\b[\s\S]{0,2500}/i)?.[0]; // PrestaShop
-    if (bloque) for (const [a, b] of pares(bloque)) if (b === null && a > ahora) { antes = a; break; }
-  }
+  const zona = ficha(html);
+  // El precio actual tiene que coincidir: así no se cuela la rebaja de otro producto.
+  const antes = ld.antes
+    ?? (igual(meta.ahora, ahora) ? meta.antes : null)
+    ?? (igual(tallas.ahora, ahora) ? tallas.antes : null)
+    ?? deMagento(zona, ahora)
+    ?? tachadoJunto(zona, ahora);
   return oferta(ahora, antes, moneda);
 }
