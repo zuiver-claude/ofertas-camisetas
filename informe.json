@@ -224,7 +224,7 @@
  },
  "https://shop.realmadrid.com/products/rmcfmz0941-mens-home-shirt-26-27-white": {
   "ok": true,
-  "ahora": 100,
+  "ahora": 125,
   "moneda": null
  },
  "https://shop.realmadrid.com/products/rmcfmz0935-mens-away-shirt-26-27-green": {
@@ -651,8 +651,10 @@
  },
  "https://www.ccfcstore.com/kit/home-kit/mens/4370_coventry-city-adult-2627-ss-home-shirt.html": {
   "ok": true,
-  "ahora": 70,
-  "moneda": "GBP"
+  "ahora": 49,
+  "antes": 70,
+  "moneda": "GBP",
+  "pct": 30
  },
  "https://www.ccfcstore.com/kit/away-kit/mens/4381_coventry-city-adult-2627-ss-away-shirt.html": {
   "ok": true,
@@ -1017,10 +1019,8 @@
  },
  "https://shop.weareimps.com/official-kit/thirdkit/adultthird/406_2627-replica-third-shirt.html": {
   "ok": true,
-  "ahora": 41.25,
-  "antes": 55,
-  "moneda": "GBP",
-  "pct": 25
+  "ahora": 55,
+  "moneda": "GBP"
  },
  "https://shop.mfc.co.uk/kits/awaykit/adult/8038_26-adult-away-shirt.html": {
   "ok": true,
