@@ -89,17 +89,17 @@
  },
  "https://deportienda.es/products/camiseta-primera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://deportienda.es/products/camiseta-segunda-equipacion-depor-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://deportienda.es/products/camiseta-tercera-equipacion-depor-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://tienda.elchecf.es/shop/camiseta-1a-equipacion-hombre/": {
@@ -492,17 +492,17 @@
  },
  "https://tienda.rcdmallorca.es/products/camiseta-primera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://tienda.rcdmallorca.es/products/camiseta-segunda-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://tienda.rcdmallorca.es/products/camiseta-tercera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://realoviedo.shop/producto/equipaciones/primera-equipacion-26-27/camiseta-hombre-primera-equipacion-26-27/": {
@@ -584,13 +584,17 @@
  },
  "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Away/Arsenal-adidas-26-27-Away-Shirt/p/MJZ3160": {
   "ok": true,
-  "ahora": 100,
-  "moneda": "USD"
+  "ahora": 70,
+  "antes": 100,
+  "moneda": "USD",
+  "pct": 30
  },
  "https://arsenaldirect.arsenal.com/Football-Shirts-and-Kit/Third/Arsenal-adidas-26-27-Third-Shirt/p/MKQ6512": {
   "ok": true,
-  "ahora": 100,
-  "moneda": "USD"
+  "ahora": 60,
+  "antes": 100,
+  "moneda": "USD",
+  "pct": 40
  },
  "https://superstore.afcb.co.uk/products/mens-home-shirt-26-27-red-black": {
   "ok": true,
@@ -1252,12 +1256,12 @@
  },
  "https://store.atalanta.it/it/atalanta-maglia-gara-home-2026-27": {
   "ok": true,
-  "ahora": 95,
+  "ahora": 76,
   "moneda": "EUR"
  },
  "https://store.atalanta.it/it/atalanta-maglia-gara-away-2026-27": {
   "ok": true,
-  "ahora": 95,
+  "ahora": 76,
   "moneda": "EUR"
  },
  "https://store.atalanta.it/it/atalanta-maglia-gara-third-2026-27": {
@@ -1317,7 +1321,7 @@
  },
  "https://www.fiorentinastore.com/it/fiorentina-maglia-gara-away-2026-27": {
   "ok": true,
-  "ahora": 95,
+  "ahora": 76,
   "moneda": "EUR"
  },
  "https://www.fiorentinastore.com/it/fiorentina-maglia-gara-third-2026-27": {
@@ -1415,8 +1419,10 @@
  },
  "https://store.acmilan.com/products/acm-home-jersey-replica-784121-a82": {
   "ok": true,
-  "ahora": 100,
-  "moneda": null
+  "ahora": 80,
+  "antes": 100,
+  "moneda": null,
+  "pct": 20
  },
  "https://store.acmilan.com/products/acm-away-jersey-replica": {
   "ok": true,
@@ -1425,8 +1431,10 @@
  },
  "https://store.acmilan.com/products/acm-third-jersey-replica-784138-c72": {
   "ok": true,
-  "ahora": 100,
-  "moneda": null
+  "ahora": 80,
+  "antes": 100,
+  "moneda": null,
+  "pct": 20
  },
  "https://shop.acmonza.com/maglia-uomo-nike-ac-monza-home-20262027": {
   "ok": true,
@@ -1543,17 +1551,17 @@
  },
  "https://store.ssarezzo.it/products/maglia-gara-amaranto-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://store.ssarezzo.it/products/maglia-gara-avorio-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://store.ssarezzo.it/products/maglia-gara-nera-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://www.usavellinostore.com/1503-5299-maglia-gara-26-27-home.html": {
@@ -1712,17 +1720,17 @@
  },
  "https://store.pisasportingclub.com/products/maglia-gara-home-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://store.pisasportingclub.com/products/maglia-gara-away-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://store.pisasportingclub.com/products/maglia-gara-third-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 99,
+  "ahora": 98,
   "moneda": null
  },
  "https://shop.sampdoria.it/products/maglia-gara-home-2026-27": {
@@ -2540,17 +2548,17 @@
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-thuisshirt-2026-2027-mannen": {
   "ok": true,
-  "ahora": 55,
+  "ahora": 54,
   "antes": 90,
   "moneda": null,
-  "pct": 39
+  "pct": 40
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-uitshirt-2026-2027-mannen": {
   "ok": true,
-  "ahora": 64,
+  "ahora": 63,
   "antes": 90,
   "moneda": null,
-  "pct": 29
+  "pct": 30
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-derde-shirt-2026-2027-mannen": {
   "ok": true,
@@ -2569,16 +2577,19 @@
   "agotada": true
  },
  "https://shop.ga-eagles.nl/product/thuisshirt-2026-2027-senior/": {
-  "ok": false,
-  "motivo": "ETIMEDOUT"
+  "ok": true,
+  "ahora": 74.95,
+  "moneda": "EUR"
  },
  "https://shop.ga-eagles.nl/product/uitshirt-2026-2027-senior/": {
-  "ok": false,
-  "motivo": "ETIMEDOUT"
+  "ok": true,
+  "ahora": 74.95,
+  "moneda": "EUR"
  },
  "https://shop.ga-eagles.nl/product/derde-shirt-26-27/": {
-  "ok": false,
-  "motivo": "ETIMEDOUT"
+  "ok": true,
+  "ahora": 74.95,
+  "moneda": "EUR"
  },
  "https://webshop.fcgroningen.nl/producten/cadeautips/e50-tot-e75/fc-groningen-thuisshirt-robey-26-27/": {
   "ok": true,
