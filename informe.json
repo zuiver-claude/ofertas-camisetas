@@ -16,12 +16,12 @@
  },
  "https://shop.athletic-club.eus/products/home-short-sleeve-shirt-men": {
   "ok": true,
-  "ahora": 86,
+  "ahora": 85,
   "moneda": null
  },
  "https://shop.athletic-club.eus/products/away-short-sleeve-shirt-men-26-27": {
   "ok": true,
-  "ahora": 86,
+  "ahora": 85,
   "moneda": null
  },
  "https://shop.atleticodemadrid.com/es/camiseta-hombre-1-equipacion-26-27/II1893-101.html": {
@@ -338,10 +338,10 @@
  },
  "https://tienda.burgoscf.es/products/camiseta-tercera-equipacion-adulto-26-27": {
   "ok": true,
-  "ahora": 48.3,
+  "ahora": 55.3,
   "antes": 79,
   "moneda": null,
-  "pct": 39
+  "pct": 30
  },
  "https://tienda.cadizcf.com/products/camiseta-deportiva-hombre-kombat-2027-home-cadiz-382h8zw-cadiz-club-de-futbol-p09": {
   "ok": true,
@@ -447,17 +447,17 @@
  },
  "https://tienda.granadacf.es/products/camiseta-primera-equipacion-hombre-adidas-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://tienda.granadacf.es/products/camiseta-segunda-equipacion-hombre-adidas-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://tienda.granadacf.es/products/camiseta-tercera-equipacion-hombre-adidas-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://shop.udlaspalmas.es/primera-equipacion/295-camiseta-primera-equipacion-26-27.html": {
@@ -598,17 +598,17 @@
  },
  "https://superstore.afcb.co.uk/products/mens-home-shirt-26-27-red-black": {
   "ok": true,
-  "ahora": 85,
+  "ahora": 84,
   "moneda": null
  },
  "https://superstore.afcb.co.uk/products/mens-away-shirt-26-27-purple": {
   "ok": true,
-  "ahora": 85,
+  "ahora": 84,
   "moneda": null
  },
  "https://superstore.afcb.co.uk/products/mens-third-shirt-26-27-marshmallow": {
   "ok": true,
-  "ahora": 85,
+  "ahora": 84,
   "moneda": null
  },
  "https://shop.brentfordfc.com/kit/2628-home-kit/adult/5838_brentford-2628-mens-replica-home-shirt.html": {
@@ -623,8 +623,10 @@
  },
  "https://shop.brentfordfc.com/kit/2627-third-kit/adult/5843_brentford-2627-mens-replica-third-shirt.html": {
   "ok": true,
-  "ahora": 65,
-  "moneda": "GBP"
+  "ahora": 46,
+  "antes": 65,
+  "moneda": "GBP",
+  "pct": 29
  },
  "https://shop.brightonandhovealbion.com/kit/home-kit/adult/7588_bhafc-adult-2627-home-shirt.html": {
   "ok": true,
@@ -834,17 +836,17 @@
  },
  "https://shop.nottinghamforest.co.uk/products/nffc-26-27-home-shirt": {
   "ok": true,
-  "ahora": 120,
+  "ahora": 115,
   "moneda": null
  },
  "https://shop.nottinghamforest.co.uk/products/nffc-26-27-away-shirt": {
   "ok": true,
-  "ahora": 120,
+  "ahora": 115,
   "moneda": null
  },
  "https://shop.nottinghamforest.co.uk/products/nffc-26-27-third-shirt": {
   "ok": true,
-  "ahora": 120,
+  "ahora": 115,
   "moneda": null
  },
  "https://www.safcstore.com/en/sunderland-hummel-home-shirt-2026-27/p-354436404488715302+z-91-2047162470": {
@@ -1227,13 +1229,17 @@
  },
  "https://shop.wolves.co.uk/kit/all-kit/adult/6548_2026-27-wolves-away-shirt-adult.html": {
   "ok": true,
-  "ahora": 60,
-  "moneda": "GBP"
+  "ahora": 42,
+  "antes": 60,
+  "moneda": "GBP",
+  "pct": 30
  },
  "https://shop.wolves.co.uk/kit/all-kit/adult/6568_2026-27-wolves-third-shirt-adult.html": {
   "ok": true,
-  "ahora": 60,
-  "moneda": "GBP"
+  "ahora": 42,
+  "antes": 60,
+  "moneda": "GBP",
+  "pct": 30
  },
  "https://shop.wrexhamafc.co.uk/products/26-27-home-shirt-ss": {
   "ok": true,
@@ -1299,17 +1305,17 @@
  },
  "https://shop.comofootball.com/products/como-1907-maglia-gara-home-2026-27": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://shop.comofootball.com/products/como-1907-maglia-gara-away-2026-27": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://shop.comofootball.com/products/como-1907-maglia-gara-third-2026-27": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://www.fiorentinastore.com/it/fiorentina-maglia-gara-home-2026-27": {
@@ -1329,19 +1335,19 @@
  },
  "https://store.frosinonecalcio.com/products/maglia-gara-home-26-27-gialla": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null,
   "agotada": true
  },
  "https://store.frosinonecalcio.com/products/maglia-gara-away-26-27-beige": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null,
   "agotada": true
  },
  "https://store.frosinonecalcio.com/products/maglia-gara-third-26-27-nera": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null,
   "agotada": true
  },
@@ -1466,17 +1472,17 @@
  },
  "https://shop.parmacalcio1913.com/products/maglia-gara-home-26-27-parma-calcio": {
   "ok": true,
-  "ahora": 72,
+  "ahora": 71,
   "moneda": null
  },
  "https://shop.parmacalcio1913.com/products/maglia-gara-away-26-27-parma-calcio": {
   "ok": true,
-  "ahora": 72,
+  "ahora": 71,
   "moneda": null
  },
  "https://shop.parmacalcio1913.com/products/maglia-gara-third-26-27-parma-calcio": {
   "ok": true,
-  "ahora": 72,
+  "ahora": 71,
   "moneda": null
  },
  "https://store.asroma.com/en/products/as-roma-home-jersey-26-27": {
@@ -1616,17 +1622,17 @@
  },
  "https://store.uscremonese.it/products/us-cremonese-maglia-home-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://store.uscremonese.it/products/us-cremonese-maglia-away-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://store.uscremonese.it/products/us-cremonese-maglia-third-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://www.empolifc.it/prd/MGH-26-27/maglia-gara-home-empoli-fc-202627-kombat-maglia-gara-home-empoli-fc-202627-kombat": {
@@ -1751,17 +1757,17 @@
  },
  "https://shop.fc-suedtirol.com/products/match-home-jersey-26-27-copia": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://shop.fc-suedtirol.com/products/match-away-short-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://shop.fc-suedtirol.com/products/match-third-jersey-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://www.lrvicenza.net/prodotto/maglia-home-26-27/": {
@@ -1896,19 +1902,19 @@
  },
  "https://www.boutique-losc.fr/products/maillot-domicile-26-27": {
   "ok": true,
-  "ahora": 104,
+  "ahora": 103,
   "moneda": null,
   "agotada": true
  },
  "https://www.boutique-losc.fr/products/maillot-exterieur-26-27": {
   "ok": true,
-  "ahora": 104,
+  "ahora": 103,
   "moneda": null,
   "agotada": true
  },
  "https://www.boutique-losc.fr/products/maillot-third-26-27": {
   "ok": true,
-  "ahora": 104,
+  "ahora": 103,
   "moneda": null,
   "agotada": true
  },
@@ -2693,17 +2699,17 @@
  },
  "https://shop.fcutrecht.nl/products/fc-utrecht-thuisshirt-26-27-mannen": {
   "ok": true,
-  "ahora": 80,
+  "ahora": 79,
   "moneda": null
  },
  "https://shop.fcutrecht.nl/products/fc-utrecht-uitshirt-26-27-mannen": {
   "ok": true,
-  "ahora": 80,
+  "ahora": 79,
   "moneda": null
  },
  "https://shop.fcutrecht.nl/products/fc-utrecht-derde-shirt-26-27-mannen": {
   "ok": true,
-  "ahora": 80,
+  "ahora": 79,
   "moneda": null
  },
  "https://webshop.willem-ii.nl/products/willem-ii-thuisshirt-26-27-senior": {
