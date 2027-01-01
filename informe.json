@@ -89,17 +89,17 @@
  },
  "https://deportienda.es/products/camiseta-primera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://deportienda.es/products/camiseta-segunda-equipacion-depor-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://deportienda.es/products/camiseta-tercera-equipacion-depor-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://tienda.elchecf.es/shop/camiseta-1a-equipacion-hombre/": {
@@ -492,17 +492,17 @@
  },
  "https://tienda.rcdmallorca.es/products/camiseta-primera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://tienda.rcdmallorca.es/products/camiseta-segunda-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://tienda.rcdmallorca.es/products/camiseta-tercera-equipacion-2026-2027": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://realoviedo.shop/producto/equipaciones/primera-equipacion-26-27/camiseta-hombre-primera-equipacion-26-27/": {
@@ -733,17 +733,17 @@
  },
  "https://shop.itfc.co.uk/products/2627-adult-home-shirt-ss-blue": {
   "ok": true,
-  "ahora": 65,
+  "ahora": 64,
   "antes": 93,
   "moneda": null,
-  "pct": 30
+  "pct": 31
  },
  "https://shop.itfc.co.uk/products/2627-adult-away-shirt-ss-n-a": {
   "ok": true,
-  "ahora": 65,
+  "ahora": 64,
   "antes": 93,
   "moneda": null,
-  "pct": 30
+  "pct": 31
  },
  "https://shop.itfc.co.uk/products/2627-adult-third-shirt-ss": {
   "ok": true,
@@ -982,8 +982,10 @@
  },
  "https://clubshop.cafc.co.uk/products/2026-27-charlton-athletic-home-shirt-red": {
   "ok": true,
-  "ahora": 77,
-  "moneda": null
+  "ahora": 39,
+  "antes": 77,
+  "moneda": null,
+  "pct": 49
  },
  "https://clubshop.cafc.co.uk/products/2026-27-charlton-athletic-away-shirt-white": {
   "ok": true,
@@ -1014,13 +1016,17 @@
  },
  "https://shop.weareimps.com/official-kit/awaykit/adultaway/392_2627-replica-away-shirt.html": {
   "ok": true,
-  "ahora": 55,
-  "moneda": "GBP"
+  "ahora": 38.5,
+  "antes": 55,
+  "moneda": "GBP",
+  "pct": 30
  },
  "https://shop.weareimps.com/official-kit/thirdkit/adultthird/406_2627-replica-third-shirt.html": {
   "ok": true,
-  "ahora": 55,
-  "moneda": "GBP"
+  "ahora": 38.5,
+  "antes": 55,
+  "moneda": "GBP",
+  "pct": 30
  },
  "https://shop.mfc.co.uk/kits/awaykit/adult/8038_26-adult-away-shirt.html": {
   "ok": true,
@@ -1540,32 +1546,32 @@
  },
  "https://shop.veneziafc.it/products/home-jersey-26-27-venezia": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://shop.veneziafc.it/products/away-jersey-26-27-venezia": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://shop.veneziafc.it/products/third-jersey-26-27-venezia": {
   "ok": true,
-  "ahora": 134,
+  "ahora": 133,
   "moneda": null
  },
  "https://store.ssarezzo.it/products/maglia-gara-amaranto-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://store.ssarezzo.it/products/maglia-gara-avorio-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://store.ssarezzo.it/products/maglia-gara-nera-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://www.usavellinostore.com/1503-5299-maglia-gara-26-27-home.html": {
@@ -1724,17 +1730,17 @@
  },
  "https://store.pisasportingclub.com/products/maglia-gara-home-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://store.pisasportingclub.com/products/maglia-gara-away-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://store.pisasportingclub.com/products/maglia-gara-third-pisa-sc-26-27": {
   "ok": true,
-  "ahora": 98,
+  "ahora": 97,
   "moneda": null
  },
  "https://shop.sampdoria.it/products/maglia-gara-home-2026-27": {
@@ -1799,44 +1805,47 @@
  },
  "https://boutique.angers-sco.fr/products/maillot-domicile-ad-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://boutique.angers-sco.fr/products/maillot-exterieur-ad-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://boutique.angers-sco.fr/products/maillot-third-ad-26-27": {
   "ok": true,
-  "ahora": 93,
+  "ahora": 92,
   "moneda": null
  },
  "https://boutique.aja.fr/products/maillot-domicile-adulte-26-27": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 96,
+  "moneda": null
  },
  "https://boutique.aja.fr/products/maillot-exterieur-adulte-26-27": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 96,
+  "moneda": null
  },
  "https://boutique.aja.fr/products/maillot-third-adulte-26-27": {
-  "ok": false,
-  "motivo": "no encuentro el precio"
+  "ok": true,
+  "ahora": 96,
+  "moneda": null
  },
  "https://boutique.sb29.com/products/maillot-domicile-adulte-2627": {
   "ok": true,
-  "ahora": 108,
+  "ahora": 107,
   "moneda": null
  },
  "https://boutique.sb29.com/products/maillot-exterieur-blanc-adulte-2627": {
   "ok": true,
-  "ahora": 108,
+  "ahora": 107,
   "moneda": null
  },
  "https://boutique.sb29.com/products/maillot-exterieur-bleu-et-or-adulte-2627": {
   "ok": true,
-  "ahora": 108,
+  "ahora": 107,
   "moneda": null
  },
  "https://boutique.rcstrasbourgalsace.fr/products/maillots-home-rcsa-h-replica": {
@@ -1887,17 +1896,17 @@
  },
  "https://boutique.rclens.fr/p/tenues-de-match/domicile/maillot-replica-domicile-adulte-homme-2026-2027": {
   "ok": true,
-  "ahora": 100,
+  "ahora": 90,
   "moneda": "EUR"
  },
  "https://boutique.rclens.fr/p/tenues-de-match/exterieur/maillot-replica-exterieur-adulte-homme-2026-2027": {
   "ok": true,
-  "ahora": 100,
+  "ahora": 90,
   "moneda": "EUR"
  },
  "https://boutique.rclens.fr/p/tenues-de-match/third/maillot-replica-third-adulte-homme-2026-2027": {
   "ok": true,
-  "ahora": 100,
+  "ahora": 90,
   "moneda": "EUR"
  },
  "https://www.boutique-losc.fr/products/maillot-domicile-26-27": {
@@ -1989,17 +1998,17 @@
  },
  "https://boutique.parisfc.fr/products/maillot-paris-fc-domicile-26-27": {
   "ok": true,
-  "ahora": 109,
+  "ahora": 108,
   "moneda": null
  },
  "https://boutique.parisfc.fr/products/maillot-paris-fc-exterieur-26-27": {
   "ok": true,
-  "ahora": 109,
+  "ahora": 108,
   "moneda": null
  },
  "https://boutique.parisfc.fr/products/maillot-paris-fc-third-26-27": {
   "ok": true,
-  "ahora": 109,
+  "ahora": 108,
   "moneda": null
  },
  "https://store.psg.fr/es/maillot-domicile-stadium-psg-nike-26/27/p-137703163635607796+z-99-1748606335": {
@@ -2548,20 +2557,22 @@
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-thuisshirt-2026-2027-mannen": {
   "ok": true,
-  "ahora": 90,
+  "ahora": 89,
   "moneda": null
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-uitshirt-2026-2027-mannen": {
   "ok": true,
   "ahora": 63,
-  "antes": 90,
+  "antes": 89,
   "moneda": null,
-  "pct": 30
+  "pct": 29
  },
  "https://fanshop.feyenoord.nl/products/feyenoord-derde-shirt-2026-2027-mannen": {
   "ok": true,
-  "ahora": 90,
-  "moneda": null
+  "ahora": 54,
+  "antes": 89,
+  "moneda": null,
+  "pct": 39
  },
  "https://webshop.fortunasittard.nl/products/fortuna-sittard-thuisshirt-2026-2027": {
   "ok": true,
@@ -2616,17 +2627,17 @@
  },
  "https://necfanshop.nl/products/n-e-c-wedstrijdshirt-thuis-26-27": {
   "ok": true,
-  "ahora": 71,
+  "ahora": 70,
   "moneda": null
  },
  "https://necfanshop.nl/products/n-e-c-wedstrijdshirt-uit-26-27": {
   "ok": true,
-  "ahora": 71,
+  "ahora": 70,
   "moneda": null
  },
  "https://necfanshop.nl/products/n-e-c-wedstrijdshirt-derde-26-27": {
   "ok": true,
-  "ahora": 71,
+  "ahora": 70,
   "moneda": null
  },
  "https://www.voetbalshop.nl/adidas-pec-zwolle-thuisshirt-2026-2027.html": {
